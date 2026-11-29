@@ -25,9 +25,9 @@
         "threshold_gbp": 25,
         "threshold_aud": 50,
         "threshold_cad": 40,
-        "empty_text": "🚚 FREE shipping on orders over {threshold}",
-        "progress_text": "🚚 Add {remaining} more for FREE shipping!",
-        "success_text": "✓ You've unlocked FREE shipping!",
+        "empty_text": "\ud83d\ude9a FREE shipping on orders over {threshold}",
+        "progress_text": "\ud83d\ude9a Add {remaining} more for FREE shipping!",
+        "success_text": "\u2713 You've unlocked FREE shipping!",
         "bg_color": "#4d8c44",
         "text_color": "#ffffff"
       }
@@ -35,36 +35,44 @@
     "announcement-bar": {
       "type": "announcement-bar",
       "blocks": {
+        "msg0": {
+          "type": "announcement",
+          "settings": {
+            "text": "Put Your Gut First. Science-backed probiotics for every body.",
+            "link": "/collections/all"
+          }
+        },
         "msg1": {
           "type": "announcement",
           "settings": {
-            "text": "🚚 Free Shipping over R500 (SA) / $30 (US)",
+            "text": "\ud83d\ude9a Free Shipping over R500 (SA) / $30 (US)",
             "link": "/collections/all"
           }
         },
         "msg2": {
           "type": "announcement",
           "settings": {
-            "text": "⚡ Subscribe & Save 15% — free shipping included",
+            "text": "\u26a1 Subscribe & Save 15% \u2014 free shipping included",
             "link": "/collections/all"
           }
         },
         "msg3": {
           "type": "announcement",
           "settings": {
-            "text": "🧪 Patented MEP Delivery — 1000× more reach you alive",
+            "text": "\ud83e\uddea Patented MEP Delivery \u2014 1000\u00d7 more reach you alive",
             "link": "/pages/what-is-microencapsulation"
           }
         },
         "msg4": {
           "type": "announcement",
           "settings": {
-            "text": "🔄 30-Day Money-Back Guarantee",
+            "text": "\ud83d\udd04 30-Day Money-Back Guarantee",
             "link": "/policies/refund-policy"
           }
         }
       },
       "block_order": [
+        "msg0",
         "msg1",
         "msg2",
         "msg3",

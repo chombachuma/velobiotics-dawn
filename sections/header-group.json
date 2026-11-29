@@ -59,8 +59,8 @@
         "msg3": {
           "type": "announcement",
           "settings": {
-            "text": "\ud83e\uddea Patented MEP Delivery \u2014 1000\u00d7 more reach you alive",
-            "link": "/pages/what-is-microencapsulation"
+            "text": "\ud83e\uddea Patented MEP Delivery: up to 1000\u00d7 more probiotics reach the gut alive. Why 1000\u00d7?",
+            "link": "shopify://pages/why-1000x"
           }
         },
         "msg4": {

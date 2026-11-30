@@ -339,7 +339,6 @@
 </head>
 
   <body class="gradient{% if settings.animations_hover_elements != 'none' %} animate--hover-{{ settings.animations_hover_elements }}{% endif %}">
-{% render 'vb-bf-countdown' %}
     <a class="skip-to-content-link button visually-hidden" href="#MainContent">
       {{ 'accessibility.skip_to_text' | t }}
     </a>
@@ -354,7 +353,7 @@
         assign vb_landing = true
       endif
     -%}
-    {%- unless vb_landing -%}{% render 'vb-funeral-bar' %}{% sections 'header-group' %}{%- endunless -%}
+    {%- unless vb_landing -%}{% sections 'header-group' %}{%- endunless -%}
 
     <main id="MainContent" class="content-for-layout focus-none" role="main" tabindex="-1">
       {{ content_for_layout }}
@@ -435,8 +434,8 @@
   {% render 'vb-wheel' %}
   {% if template.name == 'index' or template.name == 'page' or template.name == 'product' %}{% render 'vb-jm-lightbox' %}{% endif %}
   {%- endunless -%}
-{% render 'vb-funeral-cap', mode: 'script' %}
-{% render 'vb-tissue-gift' %}
-{%- if request.path contains '/pages/quiz' -%}{% render 'vb-quiz-funeral' %}{%- endif -%}
+
+
+
 </body>
 </html>

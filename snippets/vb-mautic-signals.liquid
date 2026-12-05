@@ -1,0 +1,54 @@
+{%- comment -%}
+Velobiotics Mautic signals v1 (5 Dec 2026, Velo Marketing). Omnisend-parity storefront tracking, reverse-engineered from
+Omnisend launcher-v2.js: (1) email-click identity: ?mauid= from Mautic email links is kept in a first-party cookie +
+localStorage for 365 days (Omnisend used omnisendContactID); logged-in customers are identified by email.
+(2) identified page visit (max 1 per 30 min) -> /hooks/visit. (3) product view with title, price, image -> /hooks/view.
+(4) cart diff via /cart.js (on load and after add/change) -> /hooks/cart, so carts that never reach checkout are recovered.
+Anonymous visitors send nothing. Respects Shopify customer privacy (declined = no tracking). Do not add ad pixels here.
+{%- endcomment -%}
+<script>
+(function () {
+  'use strict';
+  var H = 'https://mautic.velobiotics.com/hooks/', K = '82d96dc487a9210eca5f6edf3bf93f3d';
+  try { if (window.Shopify && Shopify.customerPrivacy && Shopify.customerPrivacy.getTrackingConsent) { var c = Shopify.customerPrivacy.getTrackingConsent(); if (c === 'declined' || c === 'no' || c === false) return; } } catch (e) {}
+  function ls(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+  function ss(k, v) { try { if (v === undefined) return sessionStorage.getItem(k); sessionStorage.setItem(k, v); } catch (e) { return null; } }
+  var q = new URLSearchParams(location.search), m = (q.get('mauid') || '').toLowerCase().replace(/[^0-9a-f]/g, '');
+  if (m.length === 16) { ls('vb_mauid', m); document.cookie = 'vb_mauid=' + m + ';path=/;max-age=31536000;SameSite=Lax'; }
+  var uid = ls('vb_mauid') || ((document.cookie.match(/(?:^|; )vb_mauid=([0-9a-f]{16})/) || [])[1]) || '';
+  var email = {% if customer %}{{ customer.email | json }}{% else %}''{% endif %};
+  if (!uid && !email) return;
+  var nf = window.fetch;
+  function post(path, body) {
+    if (uid) body.mauid = uid; if (email) body.email = email;
+    try { nf.call(window, H + path, { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Pixel-Key': K }, body: JSON.stringify(body), keepalive: true }).catch(function () {}); } catch (e) {}
+  }
+  var lv = +(ss('vb_visit_at') || 0);
+  if (Date.now() - lv > 30 * 60 * 1000) { ss('vb_visit_at', String(Date.now())); post('visit', { url: location.origin + location.pathname }); }
+  {%- if template.name == 'product' and product %}
+  var pv = {{ product.handle | json }};
+  if (ss('vb_pv') !== pv) {
+    ss('vb_pv', pv);
+    post('view', { handle: pv, title: {{ product.title | json }}, url: location.origin + location.pathname,
+      price: {{ product.selected_or_first_available_variant.price | json }}, currency: {{ cart.currency.iso_code | json }},
+      image: {% if product.featured_image %}{{ product.featured_image | image_url: width: 600 | prepend: 'https:' | json }}{% else %}''{% endif %} });
+  }
+  {%- endif %}
+  function cartSync() {
+    nf.call(window, '/cart.js', { credentials: 'same-origin' }).then(function (r) { return r.json(); }).then(function (c) {
+      if (!c || !c.items || !c.items.length) return;
+      var sig = c.items.map(function (i) { return i.variant_id + ':' + i.quantity; }).join(',');
+      if (ls('vb_cart_sig') === sig) return; ls('vb_cart_sig', sig);
+      post('cart', { host: location.hostname, currency: c.currency, total: c.total_price,
+        items: c.items.slice(0, 20).map(function (i) { return { handle: i.handle, title: i.product_title, variant_id: i.variant_id, qty: i.quantity, line_price: i.final_line_price, image: i.image }; }) });
+    }).catch(function () {});
+  }
+  cartSync();
+  window.fetch = function () {
+    var a = arguments[0], u = String((a && a.url) || a || ''), p = nf.apply(this, arguments);
+    if (/\/cart\/(add|change|update)/.test(u)) { p.then(function () { setTimeout(cartSync, 800); }).catch(function () {}); }
+    return p;
+  };
+  document.addEventListener('submit', function (e) { if (e.target && /\/cart\/add/.test(e.target.action || '')) setTimeout(cartSync, 1500); }, true);
+})();
+</script>

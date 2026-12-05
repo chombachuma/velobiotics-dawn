@@ -63,3 +63,35 @@ Anonymous visitors send nothing. Respects Shopify customer privacy (declined = n
   }
 })();
 </script>
+
+{%- if template.name == 'product' and product and product.available == false %}
+<div id="vb-bis" style="display:none;margin:18px 0;padding:18px;border:1px solid #d9e6d9;border-radius:14px;background:#f3f8f2;font-family:inherit">
+  <p style="margin:0 0 4px;font-weight:700;font-size:17px;color:#1f6b3a">Sold out for now. Get an email when it's back.</p>
+  <p style="margin:0 0 12px;font-size:14px;color:#4b5563">We'll send one email the moment {{ product.title | escape }} is back in stock.</p>
+  <form id="vb-bis-f" style="display:flex;gap:8px;flex-wrap:wrap">
+    <input id="vb-bis-e" type="email" required placeholder="Your email" value="{{ customer.email | escape }}" style="flex:1 1 220px;padding:12px 14px;border:1px solid #c7d3c7;border-radius:10px;font-size:15px;background:#fff">
+    <button type="submit" style="flex:0 0 auto;padding:12px 18px;border:0;border-radius:10px;background:#1f6b3a;color:#fff;font-weight:700;font-size:15px;cursor:pointer">Notify me</button>
+    <label style="flex:1 1 100%;font-size:13px;color:#4b5563"><input id="vb-bis-c" type="checkbox" style="margin-right:6px">Also send me gut-health tips and offers. Put Your Gut First.</label>
+  </form>
+  <p id="vb-bis-ok" style="display:none;margin:0;font-weight:600;color:#1f6b3a">You're on the list. We'll email you as soon as it's back.</p>
+</div>
+<script>
+(function () {
+  var box = document.getElementById('vb-bis'); if (!box) return;
+  var anchor = document.querySelector('form[action*="/cart/add"]') || document.querySelector('.product-form') || document.querySelector('main');
+  if (anchor && anchor.parentNode) anchor.parentNode.insertBefore(box, anchor.nextSibling);
+  box.style.display = 'block';
+  document.getElementById('vb-bis-f').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var em = document.getElementById('vb-bis-e').value.trim(); if (!em) return;
+    var vid = (new URLSearchParams(location.search)).get('variant') || {{ product.selected_or_first_available_variant.id | json }};
+    fetch('https://mautic.velobiotics.com/hooks/bis', { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Pixel-Key': '82d96dc487a9210eca5f6edf3bf93f3d' },
+      body: JSON.stringify({ email: em, handle: {{ product.handle | json }}, variant_id: vid, title: {{ product.title | json }}, price: {{ product.price | json }},
+        currency: {{ cart.currency.iso_code | json }}, image: {% if product.featured_image %}{{ product.featured_image | image_url: width: 600 | prepend: 'https:' | json }}{% else %}''{% endif %},
+        consent: document.getElementById('vb-bis-c').checked }) })
+      .then(function () { document.getElementById('vb-bis-f').style.display = 'none'; document.getElementById('vb-bis-ok').style.display = 'block'; })
+      .catch(function () { document.getElementById('vb-bis-ok').textContent = 'Sorry, something went wrong. Please try again.'; document.getElementById('vb-bis-ok').style.display = 'block'; });
+  });
+})();
+</script>
+{%- endif %}

@@ -77,9 +77,13 @@ Anonymous visitors send nothing. Respects Shopify customer privacy (declined = n
 </div>
 <script>
 (function () {
+  function place() {
   var box = document.getElementById('vb-bis'); if (!box) return;
-  var anchor = document.querySelector('form[action*="/cart/add"]') || document.querySelector('.product-form') || document.querySelector('main');
-  if (anchor && anchor.parentNode) anchor.parentNode.insertBefore(box, anchor.nextSibling);
+  var main = document.querySelector('main') || document.body;
+  var btn = main.querySelector('form[action*="/cart/add"] button[type="submit"]');
+  var anchor = (btn && btn.closest('form')) || main.querySelector('form[action*="/cart/add"]') || main.querySelector('.product-form') || main.querySelector('h1');
+  if (!anchor) return;
+  anchor.parentNode.insertBefore(box, anchor.nextSibling);
   box.style.display = 'block';
   document.getElementById('vb-bis-f').addEventListener('submit', function (e) {
     e.preventDefault();
@@ -92,6 +96,8 @@ Anonymous visitors send nothing. Respects Shopify customer privacy (declined = n
       .then(function () { document.getElementById('vb-bis-f').style.display = 'none'; document.getElementById('vb-bis-ok').style.display = 'block'; })
       .catch(function () { document.getElementById('vb-bis-ok').textContent = 'Sorry, something went wrong. Please try again.'; document.getElementById('vb-bis-ok').style.display = 'block'; });
   });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', place); else place();
 })();
 </script>
 {%- endif %}

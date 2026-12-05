@@ -7,7 +7,7 @@ localStorage for 365 days (Omnisend used omnisendContactID); logged-in customers
 Anonymous visitors send nothing. Respects Shopify customer privacy (declined = no tracking). Do not add ad pixels here.
 {%- endcomment -%}
 <script>
-(function () {
+(function () { try { (function () {
   'use strict';
   /* v3 (5 Dec 2026): Klaviyo parity from REA analysis of klaviyo.js modules client_identity, server_side_cookies and
      post_identification_sync: Shopify client id (_shopify_y) stitching, email capture from any storefront form, and an
@@ -74,7 +74,7 @@ Anonymous visitors send nothing. Respects Shopify customer privacy (declined = n
     nf.call(window, H + 'identify', { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Pixel-Key': K }, body: JSON.stringify({ ct: ct }) })
       .then(function (r) { return r.json(); }).then(function (d) { if (d && d.mauid) setUid(d.mauid); run(); }).catch(function () { run(); });
   } else { run(); }
-})();
+})(); } catch (err) { try { fetch('https://mautic.velobiotics.com/hooks/visit', { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Pixel-Key': '82d96dc487a9210eca5f6edf3bf93f3d' }, body: JSON.stringify({ jserr: String((err && err.stack) || err).slice(0, 400) }) }); } catch (e2) {} } })();
 </script>
 
 {%- if template.name == 'product' and product and product.available == false %}

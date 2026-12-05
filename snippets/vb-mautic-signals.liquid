@@ -17,8 +17,18 @@ Anonymous visitors send nothing. Respects Shopify customer privacy (declined = n
   if (m.length === 16) { ls('vb_mauid', m); document.cookie = 'vb_mauid=' + m + ';path=/;max-age=31536000;SameSite=Lax'; }
   var uid = ls('vb_mauid') || ((document.cookie.match(/(?:^|; )vb_mauid=([0-9a-f]{16})/) || [])[1]) || '';
   var email = {% if customer %}{{ customer.email | json }}{% else %}''{% endif %};
+  var nf = window.fetch, ct = q.get('ct');
+  if (!uid && ct) {   // Mautic adds ct= to every tracked link; hooks verifies it and returns the subscriber ID
+    nf.call(window, H + 'identify', { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Pixel-Key': K }, body: JSON.stringify({ ct: ct }) })
+      .then(function (r) { return r.json(); }).then(function (d) {
+        if (d && d.mauid && /^[0-9a-f]{16}$/.test(d.mauid)) { uid = d.mauid; ls('vb_mauid', uid); document.cookie = 'vb_mauid=' + uid + ';path=/;max-age=31536000;SameSite=Lax'; }
+        if (uid || email) run();
+      }).catch(function () { if (email) run(); });
+    return;
+  }
   if (!uid && !email) return;
-  var nf = window.fetch;
+  run();
+  function run() {
   function post(path, body) {
     if (uid) body.mauid = uid; if (email) body.email = email;
     try { nf.call(window, H + path, { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Pixel-Key': K }, body: JSON.stringify(body), keepalive: true }).catch(function () {}); } catch (e) {}
@@ -50,5 +60,6 @@ Anonymous visitors send nothing. Respects Shopify customer privacy (declined = n
     return p;
   };
   document.addEventListener('submit', function (e) { if (e.target && /\/cart\/add/.test(e.target.action || '')) setTimeout(cartSync, 1500); }, true);
+  }
 })();
 </script>

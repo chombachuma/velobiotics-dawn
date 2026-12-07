@@ -18,7 +18,9 @@ Anonymous visitors send nothing. Respects Shopify customer privacy (declined = n
   function ss(k, v) { try { if (v === undefined) return sessionStorage.getItem(k); sessionStorage.setItem(k, v); } catch (e) { return null; } }
   function ck(n) { return (document.cookie.match(new RegExp('(?:^|; )' + n + '=([^;]*)')) || [])[1] || ''; }
   var q = new URLSearchParams(location.search), m = (q.get('mauid') || '').toLowerCase().replace(/[^0-9a-f]/g, '');
-  var nf = window.fetch, ct = q.get('ct'), sid = decodeURIComponent(ck('_shopify_y') || '');
+  var nf = window.fetch, ct = q.get('ct'), sid = decodeURIComponent(ck('_shopify_y') || '') || ls('vb_sid') || ck('vb_sid');
+  if (!sid) { sid = 'vb' + Date.now().toString(36) + Math.random().toString(36).slice(2, 10); }
+  ls('vb_sid', sid); document.cookie = 'vb_sid=' + sid + ';path=/;max-age=31536000;SameSite=Lax';
   function setUid(u) { if (!/^[0-9a-f]{16}$/.test(u || '')) return; uid = u; ls('vb_mauid', u); document.cookie = 'vb_mauid=' + u + ';path=/;max-age=31536000;SameSite=Lax'; known(); }
   function known() { ls('velobiotics_wheel_known', '1'); }
   var uid = ls('vb_mauid') || ((document.cookie.match(/(?:^|; )vb_mauid=([0-9a-f]{16})/) || [])[1]) || '';

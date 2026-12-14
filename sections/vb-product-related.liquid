@@ -67,7 +67,11 @@
           <div class="vb-pr__body">
             {%- if block.settings.brand != blank -%}<span class="vb-pr__brand">{{ block.settings.brand }}</span>{%- endif -%}
             <a href="{{ p.url }}" class="vb-pr__name">{{ p.title }}</a>
-            <span class="vb-pr__rating"><span class="stars">★★★★★</span> {{ block.settings.rating | default: '4.8' }} ({{ block.settings.reviews | default: '120+' }})</span>
+            {%- comment -%} 14 Dec 2026: real Judge.me rating first; never invent one for products without reviews {%- endcomment -%}
+            {%- assign prw = p.metafields.judgeme.review_widget_data.value -%}
+            {%- if prw.number_of_reviews > 0 -%}<span class="vb-pr__rating"><span class="stars">★★★★★</span> {{ prw.average_rating | round: 1 }} ({{ prw.number_of_reviews }})</span>
+            {%- elsif block.settings.rating != blank -%}<span class="vb-pr__rating"><span class="stars">★★★★★</span> {{ block.settings.rating }} ({{ block.settings.reviews | default: '120+' }})</span>
+            {%- endif -%}
             <div class="vb-pr__price-row">
               <span class="vb-pr__price">{{ v.price | money }}</span>
               {%- if v.compare_at_price > v.price -%}<span class="vb-pr__compare">{{ v.compare_at_price | money }}</span>{%- endif -%}

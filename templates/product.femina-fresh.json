@@ -1,0 +1,776 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "hero": {
+      "type": "vb-product-hero",
+      "blocks": {
+        "b1": {
+          "type": "benefit",
+          "settings": {
+            "icon": "🦠",
+            "text": "Probiotics only, no boric acid"
+          }
+        },
+        "b2": {
+          "type": "benefit",
+          "settings": {
+            "icon": "🌸",
+            "text": "Vaginal suppository, not a capsule"
+          }
+        },
+        "b3": {
+          "type": "benefit",
+          "settings": {
+            "icon": "💧",
+            "text": "Supports a healthy acidic pH"
+          }
+        },
+        "b4": {
+          "type": "benefit",
+          "settings": {
+            "icon": "🔄",
+            "text": "Ideal after antibiotics or a boric acid course"
+          }
+        }
+      },
+      "block_order": [
+        "b1",
+        "b2",
+        "b3",
+        "b4"
+      ],
+      "settings": {
+        "brand_primary": "#8d2a89",
+        "brand_dark": "#6b1f68",
+        "brand_tint": "#fdf5fc",
+        "brand_label": "Femina Fresh™ · Probiotics ONLY",
+        "rating": "",
+        "review_count": "",
+        "hook": "Probiotics ONLY, no boric acid. A vaginal suppository that puts good bacteria back where they live, to help restore and maintain your natural balance.",
+        "ship_note": "Ships worldwide · Free shipping over the free-shipping threshold · 30-day money-back guarantee",
+        "show_subscription": false,
+        "tier_unit": "Pack",
+        "tier_unit_plural": "Packs",
+        "show_buynow": true,
+        "show_testi_marquee": false
+      }
+    },
+    "problem": {
+      "type": "vb-product-story",
+      "blocks": {
+        "p1": {
+          "type": "point",
+          "settings": {
+            "icon": "✕",
+            "text": "<strong>Antibiotics</strong> clear bad bacteria, and good bacteria with them."
+          }
+        },
+        "p2": {
+          "type": "point",
+          "settings": {
+            "icon": "✕",
+            "text": "<strong>Your period and intimacy</strong> push pH up for a few days."
+          }
+        },
+        "p3": {
+          "type": "point",
+          "settings": {
+            "icon": "✕",
+            "text": "<strong>Boric acid resets pH</strong>, but it does not add good bacteria back."
+          }
+        },
+        "p4": {
+          "type": "point",
+          "settings": {
+            "icon": "✕",
+            "text": "<strong>Oral probiotics</strong> work from the inside, which takes time to reach the vagina."
+          }
+        }
+      },
+      "block_order": [
+        "p1",
+        "p2",
+        "p3",
+        "p4"
+      ],
+      "settings": {
+        "reverse": false,
+        "brand_primary": "#8d2a89",
+        "brand_tint": "#fdf5fc",
+        "image_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3CoTqdc3EEPYJ6jrH5LNdYUmSqc/hf_20260531_162328_74b88aef-5063-4411-97cd-060a5ef86a0b.png",
+        "tag_value": "pH 3.8–4.5",
+        "tag_label": "The healthy acidic range",
+        "eyebrow": "Why balance slips",
+        "title_pre": "Good bacteria",
+        "title_highlight": "get knocked back.",
+        "desc": "Antibiotics, your period, intimacy, perfumed washes and stress can all thin out the Lactobacillus that keep the vagina acidic. When they drop, pH rises and odour or discomfort can follow."
+      }
+    },
+    "solution": {
+      "type": "vb-product-story",
+      "blocks": {
+        "s1": {
+          "type": "point",
+          "settings": {
+            "icon": "✓",
+            "text": "<strong>Probiotics ONLY</strong>. Good bacteria, nothing else doing the work."
+          }
+        },
+        "s2": {
+          "type": "point",
+          "settings": {
+            "icon": "✓",
+            "text": "<strong>Placed directly in the vagina</strong>, so the cultures start where they are needed."
+          }
+        },
+        "s3": {
+          "type": "point",
+          "settings": {
+            "icon": "✓",
+            "text": "<strong>Boric-acid free</strong>, for women who want a gentler option."
+          }
+        },
+        "s4": {
+          "type": "point",
+          "settings": {
+            "icon": "✓",
+            "text": "<strong>One suppository at bedtime</strong>. Melts at body temperature."
+          }
+        }
+      },
+      "block_order": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "settings": {
+        "reverse": true,
+        "brand_primary": "#8d2a89",
+        "brand_tint": "#fdf5fc",
+        "image_url": "",
+        "tag_value": "0 mg",
+        "tag_label": "Boric acid",
+        "eyebrow": "The Solution",
+        "title_pre": "Meet",
+        "title_highlight": "Femina Fresh™.",
+        "desc": "Probiotic-only vaginal suppositories. No boric acid, no harsh actives: just live, Lactobacillus-led cultures placed directly where they are needed, to help restore and keep a healthy, acidic balance."
+      }
+    },
+    "related": {
+      "type": "vb-product-related",
+      "blocks": {
+        "r1": {
+          "type": "product",
+          "settings": {
+            "product_handle": "femina-probiotics-cookie-fresh-with-boric-acid-suppositories",
+            "brand": "Femina™",
+            "rating": "",
+            "reviews": "",
+            "fallback_title": "",
+            "fallback_url": "",
+            "fallback_price": ""
+          }
+        },
+        "r2": {
+          "type": "product",
+          "settings": {
+            "product_handle": "femina-cookie-fresh-boric-acid-only-suppositories",
+            "brand": "Femina™",
+            "rating": "",
+            "reviews": "",
+            "fallback_title": "",
+            "fallback_url": "",
+            "fallback_price": ""
+          }
+        },
+        "r3": {
+          "type": "product",
+          "settings": {
+            "product_handle": "femina-probiotic-capsules-with-cranberry-for-women",
+            "brand": "Femina™",
+            "rating": "",
+            "reviews": "",
+            "fallback_title": "",
+            "fallback_url": "",
+            "fallback_price": ""
+          }
+        },
+        "r4": {
+          "type": "product",
+          "settings": {
+            "product_handle": "femina-suppository-applicators",
+            "brand": "Femina™",
+            "rating": "",
+            "reviews": "",
+            "fallback_title": "",
+            "fallback_url": "",
+            "fallback_price": ""
+          }
+        },
+        "r5": {
+          "type": "product",
+          "settings": {
+            "product_handle": "femina-ph-self-test-kit-for-vaginal-infections",
+            "brand": "Femina™",
+            "rating": "",
+            "reviews": "",
+            "fallback_title": "",
+            "fallback_url": "",
+            "fallback_price": ""
+          }
+        }
+      },
+      "block_order": [
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5"
+      ],
+      "settings": {
+        "brand_primary": "#8d2a89",
+        "brand_dark": "#6b1f68",
+        "brand_tint": "#fdf5fc",
+        "tint": false,
+        "eyebrow": "The Femina intimate range",
+        "title": "Where Femina Fresh fits",
+        "sub": "Use Cookie Fresh to calm a flare, Femina Fresh to restore, and Femina Capsules every day."
+      }
+    },
+    "benefits": {
+      "type": "vb-product-benefits",
+      "blocks": {
+        "f1": {
+          "type": "feat",
+          "settings": {
+            "icon": "🦠",
+            "name": "Restores good bacteria",
+            "desc": "Adds Lactobacillus-led cultures back to the vagina."
+          }
+        },
+        "f2": {
+          "type": "feat",
+          "settings": {
+            "icon": "⚖️",
+            "name": "Supports acidic pH",
+            "desc": "Good bacteria help keep pH in the healthy 3.8 to 4.5 range."
+          }
+        },
+        "f3": {
+          "type": "feat",
+          "settings": {
+            "icon": "🌸",
+            "name": "Everyday freshness",
+            "desc": "Supports comfort and freshness from day to day."
+          }
+        },
+        "f4": {
+          "type": "feat",
+          "settings": {
+            "icon": "🔄",
+            "name": "Follows boric acid",
+            "desc": "The natural next step after a Cookie Fresh course."
+          }
+        },
+        "f5": {
+          "type": "feat",
+          "settings": {
+            "icon": "💊",
+            "name": "After antibiotics",
+            "desc": "Helps put back what antibiotics knocked out."
+          }
+        },
+        "f6": {
+          "type": "feat",
+          "settings": {
+            "icon": "🚫",
+            "name": "No boric acid",
+            "desc": "A probiotic-only formula, gentle by design."
+          }
+        }
+      },
+      "block_order": [
+        "f1",
+        "f2",
+        "f3",
+        "f4",
+        "f5",
+        "f6"
+      ],
+      "settings": {
+        "brand_primary": "#8d2a89",
+        "brand_tint": "#fdf5fc",
+        "eyebrow": "Key Benefits",
+        "title_pre": "Why",
+        "title_highlight": "Femina Fresh™",
+        "sub": "What a probiotic-only vaginal suppository is for."
+      }
+    },
+    "how": {
+      "type": "vb-product-ritual",
+      "settings": {
+        "brand_primary": "#8d2a89",
+        "brand_dark": "#6b1f68",
+        "brand_tint": "#fdf5fc",
+        "form": "suppository",
+        "dose": "1 suppository",
+        "when": "at bedtime, with a clean finger or applicator",
+        "course": "7 consecutive nights",
+        "timeofday": "bedtime",
+        "mix_volume": "250 ml water or milk",
+        "eyebrow": "How to use",
+        "title_pre": "A week to",
+        "title_highlight": "restore.",
+        "anchors": "Bedtime routine|After brushing teeth|Lights out",
+        "w1_title": "Nights 1–3",
+        "w1": "Good bacteria start settling in where they are needed.",
+        "w2_title": "Nights 4–7",
+        "w2": "Complete the course to help a Lactobacillus-led balance take hold.",
+        "w3_title": "After a boric acid course",
+        "w3": "Start Femina Fresh the night after your last Cookie Fresh or Boric Acid ONLY suppository.",
+        "w4_title": "Maintenance",
+        "w4": "Use again after antibiotics or after your period, or as directed on the pack or by your healthcare practitioner."
+      }
+    },
+    "ingredients": {
+      "type": "vb-product-ingredients",
+      "blocks": {
+        "i1": {
+          "type": "ingredient",
+          "settings": {
+            "icon": "🦠",
+            "name": "Live probiotic cultures",
+            "amount": "Lactobacillus-led",
+            "desc": "The Femina women's probiotic blend, chosen for the vaginal environment."
+          }
+        },
+        "i2": {
+          "type": "ingredient",
+          "settings": {
+            "icon": "🛡️",
+            "name": "Suppository base",
+            "amount": "Melts at body temperature",
+            "desc": "Carries the cultures and releases them where they are needed."
+          }
+        },
+        "i3": {
+          "type": "ingredient",
+          "settings": {
+            "icon": "🚫",
+            "name": "Boric acid",
+            "amount": "None",
+            "desc": "Want boric acid too? Choose Cookie Fresh with Probiotics."
+          }
+        },
+        "i4": {
+          "type": "ingredient",
+          "settings": {
+            "icon": "✓",
+            "name": "Gentle format",
+            "amount": "No fragrance",
+            "desc": "No perfume, no parabens, no artificial colours."
+          }
+        }
+      },
+      "block_order": [
+        "i1",
+        "i2",
+        "i3",
+        "i4"
+      ],
+      "settings": {
+        "brand_primary": "#8d2a89",
+        "brand_dark": "#6b1f68",
+        "brand_tint": "#fdf5fc",
+        "brand_light": "#b94db4",
+        "eyebrow": "What's Inside",
+        "title": "Probiotics only. Nothing to hide.",
+        "sub": "Femina Fresh contains good bacteria and a melt-at-body-temperature base. It contains no boric acid.",
+        "facts_image_url": "",
+        "facts_label": "Supplement facts",
+        "facts_col_a": "Ingredient",
+        "facts_col_b": "Per serving",
+        "facts_caption": "The full ingredient list and live cultures per suppository are printed on the pack.",
+        "facts_foot": "Lab-tested · Doctor-formulated · Full transparency"
+      }
+    },
+    "fbt": {
+      "type": "vb-product-related",
+      "blocks": {
+        "b1": {
+          "type": "product",
+          "settings": {
+            "product_handle": "femina-probiotic-capsules-with-cranberry-for-women",
+            "brand": "Femina™",
+            "rating": "",
+            "reviews": "",
+            "fallback_title": "",
+            "fallback_url": "",
+            "fallback_price": ""
+          }
+        },
+        "b2": {
+          "type": "product",
+          "settings": {
+            "product_handle": "femina-ph-self-test-kit-for-vaginal-infections",
+            "brand": "Femina™",
+            "rating": "",
+            "reviews": "",
+            "fallback_title": "",
+            "fallback_url": "",
+            "fallback_price": ""
+          }
+        },
+        "b3": {
+          "type": "product",
+          "settings": {
+            "product_handle": "femina-suppository-applicators",
+            "brand": "Femina™",
+            "rating": "",
+            "reviews": "",
+            "fallback_title": "",
+            "fallback_url": "",
+            "fallback_price": ""
+          }
+        },
+        "b4": {
+          "type": "product",
+          "settings": {
+            "product_handle": "femina-probiotics-cookie-fresh-with-boric-acid-suppositories",
+            "brand": "Femina™",
+            "rating": "",
+            "reviews": "",
+            "fallback_title": "",
+            "fallback_url": "",
+            "fallback_price": ""
+          }
+        }
+      },
+      "block_order": [
+        "b1",
+        "b2",
+        "b3",
+        "b4"
+      ],
+      "settings": {
+        "brand_primary": "#8d2a89",
+        "brand_dark": "#6b1f68",
+        "brand_tint": "#fdf5fc",
+        "tint": true,
+        "eyebrow": "Frequently Bought Together",
+        "title": "Pair with your Femina routine",
+        "sub": "Femina Fresh works locally. These support it from the inside and help you check your balance."
+      }
+    },
+    "doctors": {
+      "type": "vb-doctors",
+      "blocks": {
+        "d1": {
+          "type": "card",
+          "settings": {
+            "icon_url": "https://www.velobiotics.com/cdn/shop/files/verified_24dp_4D8C44.svg?v=1763281966",
+            "icon_fallback": "✓",
+            "name": "Probiotic-only formula",
+            "desc": "Good bacteria, with no boric acid."
+          }
+        },
+        "d2": {
+          "type": "card",
+          "settings": {
+            "icon_url": "https://www.velobiotics.com/cdn/shop/files/medication_24dp_4D8C44.svg?v=1763281966",
+            "icon_fallback": "✓",
+            "name": "Women's health focus",
+            "desc": "Part of the Femina intimate range."
+          }
+        },
+        "d3": {
+          "type": "card",
+          "settings": {
+            "icon_url": "https://www.velobiotics.com/cdn/shop/files/science_24dp_4D8C44.svg?v=1763353073",
+            "icon_fallback": "✓",
+            "name": "Direct vaginal delivery",
+            "desc": "Cultures placed where they are needed."
+          }
+        },
+        "d4": {
+          "type": "card",
+          "settings": {
+            "icon_url": "https://www.velobiotics.com/cdn/shop/files/takeout_dining_24dp_4D8C44.svg?v=1763353199",
+            "icon_fallback": "✓",
+            "name": "Clean label",
+            "desc": "No fragrance, no parabens, no harsh chemicals."
+          }
+        }
+      },
+      "block_order": [
+        "d1",
+        "d2",
+        "d3",
+        "d4"
+      ],
+      "settings": {
+        "eyebrow": "Trusted by Doctors. Proven by Science.",
+        "title_pre": "Quality you can",
+        "title_highlight": "trust.",
+        "sub": "A probiotic-only vaginal suppository from the makers of Femina."
+      }
+    },
+    "outperform": {
+      "type": "vb-product-outperform",
+      "blocks": {
+        "o1": {
+          "type": "row",
+          "settings": {
+            "feature": "Probiotics (good bacteria)",
+            "brand_state": "yes",
+            "b_state": "yes",
+            "c_state": "no"
+          }
+        },
+        "o2": {
+          "type": "row",
+          "settings": {
+            "feature": "Boric-acid free",
+            "brand_state": "yes",
+            "b_state": "no",
+            "c_state": "no"
+          }
+        },
+        "o3": {
+          "type": "row",
+          "settings": {
+            "feature": "Restores and maintains good bacteria",
+            "brand_state": "yes",
+            "b_state": "yes",
+            "c_state": "no"
+          }
+        },
+        "o4": {
+          "type": "row",
+          "settings": {
+            "feature": "Brings a raised pH down during a flare",
+            "brand_state": "no",
+            "b_state": "yes",
+            "c_state": "yes"
+          }
+        },
+        "o5": {
+          "type": "row",
+          "settings": {
+            "feature": "Gentle follow-on after boric acid",
+            "brand_state": "yes",
+            "b_state": "no",
+            "c_state": "no"
+          }
+        }
+      },
+      "block_order": [
+        "o1",
+        "o2",
+        "o3",
+        "o4",
+        "o5"
+      ],
+      "settings": {
+        "brand_primary": "#8d2a89",
+        "brand_dark": "#6b1f68",
+        "brand_tint": "#fdf5fc",
+        "eyebrow": "",
+        "title": "Where Femina Fresh fits",
+        "sub": "Three Femina vaginal suppositories, three different jobs. Femina Fresh is the probiotic-only one.",
+        "col_features": "Features",
+        "col_brand": "Femina Fresh",
+        "brand_logo_url": "",
+        "col_b": "Cookie Fresh + Probiotics",
+        "col_c": "Boric Acid ONLY",
+        "cta_text": "Add to Cart",
+        "cta_note": "30-day money-back · Free shipping over the free-shipping threshold"
+      }
+    },
+    "judgeme": {
+      "type": "vb-judgeme",
+      "settings": {
+        "eyebrow": "Real Reviews",
+        "title_pre": "What Women",
+        "title_highlight": "Are Saying",
+        "sub": "Verified reviews collected independently by Judge.me from customers who bought this product.",
+        "scope": "product",
+        "show_stats": true
+      }
+    },
+    "faq": {
+      "type": "vb-faq",
+      "blocks": {
+        "q1": {
+          "type": "q",
+          "settings": {
+            "question": "How is Femina Fresh different from Femina Probiotic Capsules?",
+            "answer": "<p>Femina Fresh is a <strong>vaginal suppository</strong> with probiotics only. It works locally, where it is placed. Femina Probiotic Capsules are <strong>swallowed once a day</strong> and contain 10 probiotic strains plus cranberry, working from the inside. They do different jobs and can be used together.</p>"
+          }
+        },
+        "q2": {
+          "type": "q",
+          "settings": {
+            "question": "How is it different from Cookie Fresh?",
+            "answer": "<p>Femina Fresh is <strong>probiotics only</strong>. <a href=\"/products/femina-probiotics-cookie-fresh-with-boric-acid-suppositories\">Cookie Fresh with Probiotics</a> is <strong>boric acid 600 mg plus probiotics</strong>, for when symptoms are bothering you now. <a href=\"/products/femina-cookie-fresh-boric-acid-only-suppositories\">Cookie Fresh Boric Acid ONLY</a> is <strong>boric acid with no probiotics</strong>. Femina Fresh contains no boric acid.</p>"
+          }
+        },
+        "q3": {
+          "type": "q",
+          "settings": {
+            "question": "Can I use Femina Fresh after a boric acid course?",
+            "answer": "<p>Yes, that is one of its main uses. Boric acid brings pH down but does not add good bacteria back. Start Femina Fresh the night after your last boric acid suppository.</p>"
+          }
+        },
+        "q4": {
+          "type": "q",
+          "settings": {
+            "question": "Can I use it with Femina Capsules?",
+            "answer": "<p>Yes. The capsule works from the inside every day; Femina Fresh works locally. Many women use both.</p>"
+          }
+        },
+        "q5": {
+          "type": "q",
+          "settings": {
+            "question": "Can I use Femina Fresh when pregnant?",
+            "answer": "<p>Femina Fresh contains no boric acid, but please speak to your doctor or midwife before using any vaginal product during pregnancy.</p>"
+          }
+        },
+        "q6": {
+          "type": "q",
+          "settings": {
+            "question": "Can I use it during my period?",
+            "answer": "<p>It is best to pause during your period and use Femina Fresh in the days after, when pH tends to be higher.</p>"
+          }
+        },
+        "q7": {
+          "type": "q",
+          "settings": {
+            "question": "When should I see a doctor?",
+            "answer": "<p>See a healthcare practitioner if you have a fever, pelvic pain, unusual bleeding, sores, or symptoms that are severe or keep coming back. Femina Fresh supports balance; it is not a treatment for infections.</p>"
+          }
+        },
+        "q8": {
+          "type": "q",
+          "settings": {
+            "question": "What if it doesn't work for me?",
+            "answer": "<p>If you are not happy within 30 days, we will refund you in full.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "q1",
+        "q2",
+        "q3",
+        "q4",
+        "q5",
+        "q6",
+        "q7",
+        "q8"
+      ],
+      "settings": {
+        "eyebrow": "FAQ",
+        "title_pre": "Femina Fresh",
+        "title_highlight": "questions"
+      }
+    },
+    "final": {
+      "type": "vb-product-final",
+      "blocks": {
+        "g1": {
+          "type": "g",
+          "settings": {
+            "icon": "✅",
+            "text": "30-day money-back"
+          }
+        },
+        "g2": {
+          "type": "g",
+          "settings": {
+            "icon": "🚚",
+            "text": "Ships worldwide"
+          }
+        },
+        "g3": {
+          "type": "g",
+          "settings": {
+            "icon": "🔬",
+            "text": "Lab-tested every batch"
+          }
+        },
+        "g4": {
+          "type": "g",
+          "settings": {
+            "icon": "🌸",
+            "text": "Probiotics only"
+          }
+        }
+      },
+      "block_order": [
+        "g1",
+        "g2",
+        "g3",
+        "g4"
+      ],
+      "settings": {
+        "brand_primary": "#8d2a89",
+        "brand_dark": "#6b1f68",
+        "brand_light": "#b94db4",
+        "badge": "30-day money-back guarantee",
+        "title_pre": "Restore your balance,",
+        "title_highlight": "the gentle way",
+        "sub": "Probiotics only, no boric acid. Femina Fresh helps put good bacteria back where they belong. 30-day money-back guarantee.",
+        "cta_text": "Add to Cart",
+        "cta_link": "#vbpForm"
+      }
+    },
+    "science_strip": {
+      "type": "vb-science-strip",
+      "settings": {
+        "kicker": "Backed by peer-reviewed science",
+        "title_pre": "Don't take our word for it.",
+        "title_highlight": "View the science.",
+        "sub": "The shielding technology in this product was studied in three peer-reviewed papers. Read what the research actually showed, in plain English.",
+        "all_text": "View the science",
+        "all_url": "/pages/what-is-microencapsulation",
+        "bg": "#f6faf5",
+        "pad_top": 40,
+        "pad_bottom": 40
+      }
+    },
+    "guide": {
+      "type": "vb-femina-suppository-guide",
+      "settings": {
+        "brand_primary": "#8d2a89",
+        "brand_dark": "#6b1f68",
+        "brand_tint": "#fdf5fc"
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "problem",
+    "solution",
+    "guide",
+    "related",
+    "benefits",
+    "how",
+    "ingredients",
+    "fbt",
+    "doctors",
+    "outperform",
+    "science_strip",
+    "judgeme",
+    "faq",
+    "final"
+  ]
+}

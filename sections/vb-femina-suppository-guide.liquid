@@ -1,0 +1,177 @@
+{%- comment -%}
+  Femina vaginal suppository guide (14 Dec 2026, Chomba).
+  One source of truth for how the three Femina vaginal suppositories differ:
+    1. Femina Fresh                       = Probiotics ONLY        (VEL113 10s / VEL114 20s)
+    2. Femina Cookie Fresh with Probiotics = Boric acid + probiotics (VEL048 10s / VEL044 20s)
+    3. Femina Cookie Fresh Boric Acid ONLY = Boric acid ONLY       (VEL052 10s / VEL050 20s)
+  Femina Probiotic Capsules are an ORAL daily capsule and are explained as different.
+  Used on all three suppository pages and the capsule page; the card for the product being viewed is marked.
+{%- endcomment -%}
+{%- liquid
+  assign cur = product.handle | default: ''
+  assign h_fresh = 'femina-fresh-probiotics-suppositories'
+  assign h_combo = 'femina-probiotics-cookie-fresh-with-boric-acid-suppositories'
+  assign h_boric = 'femina-cookie-fresh-boric-acid-only-suppositories'
+  assign h_caps  = 'femina-probiotic-capsules-with-cranberry-for-women'
+  assign p_fresh = all_products[h_fresh]
+  assign p_combo = all_products[h_combo]
+  assign p_boric = all_products[h_boric]
+  assign p_caps  = all_products[h_caps]
+-%}
+<section class="vb-fsg" id="femina-suppository-guide" style="--fp:{{ section.settings.brand_primary }};--fd:{{ section.settings.brand_dark }};--ft:{{ section.settings.brand_tint }}">
+  <div class="vb-fsg__wrap">
+    {%- if section.settings.eyebrow != blank -%}<p class="vb-fsg__eyebrow">{{ section.settings.eyebrow }}</p>{%- endif -%}
+    <h2 class="vb-fsg__title">{{ section.settings.title }}</h2>
+    {%- if section.settings.sub != blank -%}<p class="vb-fsg__sub">{{ section.settings.sub }}</p>{%- endif -%}
+
+    <div class="vb-fsg__grid">
+      {%- comment -%} ---------- 1. FEMINA FRESH : PROBIOTICS ONLY ---------- {%- endcomment -%}
+      <article class="vb-fsg__card{% if cur == h_fresh %} is-current{% endif %}">
+        {%- if cur == h_fresh -%}<span class="vb-fsg__here">You are viewing this</span>{%- endif -%}
+        <span class="vb-fsg__role vb-fsg__role--fresh">Restore &amp; maintain</span>
+        {%- if p_fresh.featured_image -%}<img class="vb-fsg__img" src="{{ p_fresh.featured_image | image_url: width: 360 }}" alt="Femina Fresh Probiotics Suppositories" loading="lazy" width="180" height="180">{%- endif -%}
+        <h3 class="vb-fsg__name">Femina Fresh</h3>
+        <p class="vb-fsg__formula"><b>Probiotics ONLY</b> · no boric acid</p>
+        <p class="vb-fsg__does">Puts good bacteria back where they live, to help keep your vaginal pH in its healthy acidic range and support everyday freshness.</p>
+        <p class="vb-fsg__h">Choose it when</p>
+        <ul class="vb-fsg__list">
+          <li>you have finished antibiotics</li>
+          <li>you want to follow a boric acid course with good bacteria</li>
+          <li>you want freshness after your period or intimacy</li>
+          <li>you prefer a gentle option with <b>no boric acid</b></li>
+        </ul>
+        <p class="vb-fsg__note">Boric-acid free. If you are pregnant, ask your doctor or midwife before using any vaginal product.</p>
+        <p class="vb-fsg__packs">10s and 20s · 1 at bedtime</p>
+        {%- if p_fresh -%}<p class="vb-fsg__price">From {{ p_fresh.price_min | money }}</p>{%- endif -%}
+        {%- unless cur == h_fresh -%}<a class="vb-fsg__cta" href="/products/{{ h_fresh }}">See Femina Fresh</a>{%- endunless -%}
+      </article>
+
+      {%- comment -%} ---------- 2. COOKIE FRESH WITH PROBIOTICS : BORIC ACID + PROBIOTICS ---------- {%- endcomment -%}
+      <article class="vb-fsg__card{% if cur == h_combo %} is-current{% endif %}">
+        {%- if cur == h_combo -%}<span class="vb-fsg__here">You are viewing this</span>{%- endif -%}
+        <span class="vb-fsg__role vb-fsg__role--combo">Reset + restore in one</span>
+        {%- if p_combo.featured_image -%}<img class="vb-fsg__img" src="{{ p_combo.featured_image | image_url: width: 360 }}" alt="Femina Cookie Fresh with Probiotics and Boric Acid Suppositories" loading="lazy" width="180" height="180">{%- endif -%}
+        <h3 class="vb-fsg__name">Cookie Fresh with Probiotics</h3>
+        <p class="vb-fsg__formula"><b>Boric acid 600 mg + probiotics</b></p>
+        <p class="vb-fsg__does">Boric acid brings a raised pH back down, while the probiotics add good bacteria at the same time. Two jobs, one suppository.</p>
+        <p class="vb-fsg__h">Choose it when</p>
+        <ul class="vb-fsg__list">
+          <li>odour, discharge or itching is bothering you <b>now</b></li>
+          <li>the same problem keeps coming back</li>
+          <li>you want boric acid and good bacteria together</li>
+        </ul>
+        <p class="vb-fsg__note vb-fsg__note--warn">Contains boric acid: not for use if pregnant, trying to conceive or breastfeeding. Never swallow.</p>
+        <p class="vb-fsg__packs">10s and 20s · 1 at bedtime for 7 to 14 nights</p>
+        {%- if p_combo -%}<p class="vb-fsg__price">From {{ p_combo.price_min | money }}</p>{%- endif -%}
+        {%- unless cur == h_combo -%}<a class="vb-fsg__cta" href="/products/{{ h_combo }}">See Cookie Fresh with Probiotics</a>{%- endunless -%}
+      </article>
+
+      {%- comment -%} ---------- 3. COOKIE FRESH BORIC ACID ONLY ---------- {%- endcomment -%}
+      <article class="vb-fsg__card{% if cur == h_boric %} is-current{% endif %}">
+        {%- if cur == h_boric -%}<span class="vb-fsg__here">You are viewing this</span>{%- endif -%}
+        <span class="vb-fsg__role vb-fsg__role--boric">pH reset only</span>
+        {%- if p_boric.featured_image -%}<img class="vb-fsg__img" src="{{ p_boric.featured_image | image_url: width: 360 }}" alt="Femina Cookie Fresh Boric Acid ONLY Suppositories" loading="lazy" width="180" height="180">{%- endif -%}
+        <h3 class="vb-fsg__name">Cookie Fresh Boric Acid ONLY</h3>
+        <p class="vb-fsg__formula"><b>Boric acid 600 mg ONLY</b> · no probiotics</p>
+        <p class="vb-fsg__does">Boric acid on its own, to bring a raised vaginal pH back into the acidic range. It does not add good bacteria.</p>
+        <p class="vb-fsg__h">Choose it when</p>
+        <ul class="vb-fsg__list">
+          <li>you want boric acid on its own</li>
+          <li>you already take a probiotic, like Femina Capsules</li>
+          <li>your healthcare practitioner suggested boric acid only</li>
+        </ul>
+        <p class="vb-fsg__note vb-fsg__note--warn">Contains boric acid: not for use if pregnant, trying to conceive or breastfeeding. Never swallow.</p>
+        <p class="vb-fsg__packs">10s and 20s · 1 at bedtime for 7 to 14 nights</p>
+        {%- if p_boric -%}<p class="vb-fsg__price">From {{ p_boric.price_min | money }}</p>{%- endif -%}
+        {%- unless cur == h_boric -%}<a class="vb-fsg__cta" href="/products/{{ h_boric }}">See Boric Acid ONLY</a>{%- endunless -%}
+      </article>
+    </div>
+
+    <div class="vb-fsg__table-wrap">
+      <table class="vb-fsg__table">
+        <thead><tr><th></th><th>Femina Fresh</th><th>Cookie Fresh with Probiotics</th><th>Cookie Fresh Boric Acid ONLY</th></tr></thead>
+        <tbody>
+          <tr><td>Probiotics (good bacteria)</td><td class="y">Yes</td><td class="y">Yes</td><td class="n">No</td></tr>
+          <tr><td>Boric acid 600 mg</td><td class="n">No</td><td class="y">Yes</td><td class="y">Yes</td></tr>
+          <tr><td>Brings a raised pH down during a flare</td><td class="n">No</td><td class="y">Yes</td><td class="y">Yes</td></tr>
+          <tr><td>Restores and maintains good bacteria</td><td class="y">Yes</td><td class="y">Yes</td><td class="n">No</td></tr>
+          <tr><td>Boric-acid free</td><td class="y">Yes</td><td class="n">No</td><td class="n">No</td></tr>
+          <tr><td>Pack sizes</td><td>10s, 20s</td><td>10s, 20s</td><td>10s, 20s</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="vb-fsg__routine">
+      <p><b>A simple way to use them together:</b> calm a flare with <a href="/products/{{ h_combo }}">Cookie Fresh with Probiotics</a> (or <a href="/products/{{ h_boric }}">Boric Acid ONLY</a>), then follow with <a href="/products/{{ h_fresh }}">Femina Fresh</a> to put good bacteria back and keep them there.</p>
+    </div>
+
+    <div class="vb-fsg__caps{% if cur == h_caps %} is-current{% endif %}">
+      <div>
+        <p class="vb-fsg__caps-t">Not the same as Femina Probiotic Capsules</p>
+        <p class="vb-fsg__caps-d">The three products above are <b>vaginal suppositories</b> that work locally. <a href="/products/{{ h_caps }}">Femina Probiotic Capsules with Cranberry</a> are swallowed once a day and work from the inside, with 10 probiotic strains plus cranberry for urinary support. Many women use a capsule daily and a suppository when they need it.</p>
+      </div>
+      <a class="vb-fsg__quiz" href="/pages/quiz?utm_source=pdp&utm_medium=femina_guide&utm_campaign=biomatch">Not sure? Take the 60-second BioMatch quiz</a>
+    </div>
+    <p class="vb-fsg__legal">General wellness information, not a diagnosis. See a healthcare practitioner if symptoms are severe, if you have a fever, pelvic pain or unusual bleeding, or if symptoms keep coming back.</p>
+  </div>
+</section>
+
+<style>
+.vb-fsg{background:var(--ft,#fdf5fc);padding:56px 16px;font-family:inherit}
+.vb-fsg__wrap{max-width:1180px;margin:0 auto}
+.vb-fsg__eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:12px;font-weight:700;color:var(--fp,#8d2a89);margin:0 0 8px;text-align:center}
+.vb-fsg__title{font-size:clamp(24px,3.2vw,36px);line-height:1.15;margin:0 0 10px;text-align:center;color:#1f1a24}
+.vb-fsg__sub{max-width:760px;margin:0 auto 28px;text-align:center;color:#4a4450;font-size:16px;line-height:1.55}
+.vb-fsg__grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.vb-fsg__card{position:relative;background:#fff;border:1px solid #eadbe9;border-radius:18px;padding:22px 20px 20px;display:flex;flex-direction:column;box-shadow:0 6px 22px rgba(141,42,137,.06)}
+.vb-fsg__card.is-current{border:2px solid var(--fp,#8d2a89);box-shadow:0 10px 30px rgba(141,42,137,.16)}
+.vb-fsg__here{position:absolute;top:-12px;right:16px;background:var(--fp,#8d2a89);color:#fff;font-size:11px;font-weight:700;padding:4px 10px;border-radius:20px}
+.vb-fsg__role{align-self:flex-start;font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:20px;margin-bottom:12px}
+.vb-fsg__role--fresh{background:#e7f4e4;color:#2f6b27}
+.vb-fsg__role--combo{background:#f3e3f2;color:#6b1f68}
+.vb-fsg__role--boric{background:#fdeee0;color:#8a4a12}
+.vb-fsg__img{width:150px;height:150px;object-fit:contain;align-self:center;margin:0 0 10px}
+.vb-fsg__name{font-size:20px;margin:0 0 4px;color:#1f1a24;line-height:1.2}
+.vb-fsg__formula{margin:0 0 10px;font-size:14.5px;color:var(--fd,#6b1f68)}
+.vb-fsg__does{margin:0 0 12px;font-size:14.5px;line-height:1.5;color:#3a3440}
+.vb-fsg__h{margin:0 0 6px;font-size:12.5px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:#6d6573}
+.vb-fsg__list{margin:0 0 12px;padding-left:18px;font-size:14px;line-height:1.55;color:#3a3440}
+.vb-fsg__list li{margin:2px 0}
+.vb-fsg__note{font-size:12.5px;line-height:1.45;color:#2f6b27;background:#f1f8ef;border-radius:10px;padding:8px 10px;margin:0 0 10px}
+.vb-fsg__note--warn{color:#8a3a12;background:#fdf1e7}
+.vb-fsg__packs{font-size:13px;color:#6d6573;margin:0 0 6px}
+.vb-fsg__price{font-size:16px;font-weight:800;color:#1f1a24;margin:0 0 12px}
+.vb-fsg__cta{margin-top:auto;display:block;text-align:center;background:var(--fp,#8d2a89);color:#fff;text-decoration:none;font-weight:700;border-radius:999px;padding:11px 14px;font-size:14px}
+.vb-fsg__cta:hover{background:var(--fd,#6b1f68)}
+.vb-fsg__table-wrap{margin:28px 0 0;overflow-x:auto;background:#fff;border-radius:16px;border:1px solid #eadbe9}
+.vb-fsg__table{width:100%;border-collapse:collapse;font-size:14px;min-width:560px}
+.vb-fsg__table th,.vb-fsg__table td{padding:11px 12px;border-bottom:1px solid #f1e6f0;text-align:center}
+.vb-fsg__table th{background:#faf3f9;color:var(--fd,#6b1f68);font-size:13px}
+.vb-fsg__table td:first-child,.vb-fsg__table th:first-child{text-align:left;color:#3a3440;font-weight:600}
+.vb-fsg__table td.y{color:#2f6b27;font-weight:800}
+.vb-fsg__table td.n{color:#a39aa8}
+.vb-fsg__routine{margin:20px 0 0;background:#fff;border-left:4px solid var(--fp,#8d2a89);border-radius:10px;padding:14px 16px;font-size:15px;line-height:1.55;color:#3a3440}
+.vb-fsg__routine p{margin:0}
+.vb-fsg__routine a,.vb-fsg__caps a:not(.vb-fsg__quiz){color:var(--fp,#8d2a89);font-weight:700}
+.vb-fsg__caps{margin:16px 0 0;display:flex;gap:18px;align-items:center;justify-content:space-between;background:#fff;border:1px dashed #d9bdd7;border-radius:16px;padding:16px 18px}
+.vb-fsg__caps-t{margin:0 0 4px;font-weight:800;color:#1f1a24}
+.vb-fsg__caps-d{margin:0;font-size:14px;line-height:1.5;color:#3a3440}
+.vb-fsg__quiz{flex:none;background:#1f1a24;color:#fff;text-decoration:none;font-weight:700;border-radius:999px;padding:11px 16px;font-size:13.5px;white-space:nowrap}
+.vb-fsg__legal{margin:14px 0 0;font-size:12px;color:#7a7280;text-align:center}
+@media(max-width:900px){.vb-fsg__grid{grid-template-columns:1fr}.vb-fsg__caps{flex-direction:column;align-items:flex-start}.vb-fsg__quiz{white-space:normal}}
+</style>
+
+{% schema %}
+{
+  "name": "Femina suppository guide",
+  "settings": [
+    { "type": "color", "id": "brand_primary", "label": "Primary", "default": "#8d2a89" },
+    { "type": "color", "id": "brand_dark", "label": "Dark", "default": "#6b1f68" },
+    { "type": "color", "id": "brand_tint", "label": "Tint", "default": "#fdf5fc" },
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Which Femina suppository?" },
+    { "type": "text", "id": "title", "label": "Title", "default": "Three vaginal suppositories. Three different jobs." },
+    { "type": "textarea", "id": "sub", "label": "Subheading", "default": "Femina Fresh is probiotics only. Cookie Fresh with Probiotics is boric acid plus probiotics. Cookie Fresh Boric Acid ONLY is boric acid on its own. Here is how to pick." }
+  ],
+  "presets": [{ "name": "Femina suppository guide" }]
+}
+{% endschema %}

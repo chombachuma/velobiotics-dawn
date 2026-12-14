@@ -54,7 +54,7 @@
         "brand_label": "Femina Fresh™ · Probiotics ONLY",
         "rating": "",
         "review_count": "",
-        "hook": "Probiotics ONLY, no boric acid. A vaginal suppository that puts good bacteria back where they live, to help restore and maintain your natural balance.",
+        "hook": "Probiotics ONLY, no boric acid. 5 billion CFU of the 10-strain Femina Probiotic Blend in each vaginal suppository, to improve vaginal pH balance and help reduce odour, yeast and BV.",
         "ship_note": "Ships worldwide · Free shipping over the free-shipping threshold · 30-day money-back guarantee",
         "show_subscription": false,
         "tier_unit": "Pack",
@@ -157,12 +157,12 @@
         "brand_primary": "#8d2a89",
         "brand_tint": "#fdf5fc",
         "image_url": "",
-        "tag_value": "0 mg",
-        "tag_label": "Boric acid",
+        "tag_value": "5 billion",
+        "tag_label": "CFU per suppository",
         "eyebrow": "The Solution",
         "title_pre": "Meet",
         "title_highlight": "Femina Fresh™.",
-        "desc": "Probiotic-only vaginal suppositories. No boric acid, no harsh actives: just live, Lactobacillus-led cultures placed directly where they are needed, to help restore and keep a healthy, acidic balance."
+        "desc": "Probiotic-only vaginal suppositories. Each one delivers 5 billion CFU of the Femina Probiotic Blend: 10 Lactobacillus and Bifidobacterium strains placed directly where they are needed. No boric acid."
       }
     },
     "related": {
@@ -331,14 +331,14 @@
         "title_pre": "A week to",
         "title_highlight": "restore.",
         "anchors": "Bedtime routine|After brushing teeth|Lights out",
-        "w1_title": "Nights 1–3",
-        "w1": "Good bacteria start settling in where they are needed.",
-        "w2_title": "Nights 4–7",
-        "w2": "Complete the course to help a Lactobacillus-led balance take hold.",
+        "w1_title": "Nights 1–7",
+        "w1": "Insert 1 suppository at bedtime for 7 consecutive nights.",
+        "w2_title": "If symptoms persist",
+        "w2": "Repeat for another 7 nights.",
         "w3_title": "After a boric acid course",
         "w3": "Start Femina Fresh the night after your last Cookie Fresh or Boric Acid ONLY suppository.",
-        "w4_title": "Maintenance",
-        "w4": "Use again after antibiotics or after your period, or as directed on the pack or by your healthcare practitioner."
+        "w4_title": "Long-term",
+        "w4": "For ongoing balance, take Femina Probiotic Capsules with Cranberry once a day."
       }
     },
     "ingredients": {
@@ -348,9 +348,9 @@
           "type": "ingredient",
           "settings": {
             "icon": "🦠",
-            "name": "Live probiotic cultures",
-            "amount": "Lactobacillus-led",
-            "desc": "The Femina women's probiotic blend, chosen for the vaginal environment."
+            "name": "Femina Probiotic Blend",
+            "amount": "5 billion CFU",
+            "desc": "L. acidophilus, L. plantarum, L. rhamnosus, L. reuteri, L. casei, L. fermentum, L. gasseri, B. lactis, B. bifidum, B. longum."
           }
         },
         "i2": {
@@ -375,9 +375,9 @@
           "type": "ingredient",
           "settings": {
             "icon": "✓",
-            "name": "Gentle format",
-            "amount": "No fragrance",
-            "desc": "No perfume, no parabens, no artificial colours."
+            "name": "Non-GMO",
+            "amount": "Natural",
+            "desc": "Made in South Africa. 2 applicators in every 10s pack."
           }
         }
       },
@@ -394,12 +394,12 @@
         "brand_light": "#b94db4",
         "eyebrow": "What's Inside",
         "title": "Probiotics only. Nothing to hide.",
-        "sub": "Femina Fresh contains good bacteria and a melt-at-body-temperature base. It contains no boric acid.",
+        "sub": "Each suppository contains 5 billion CFU of the Femina Probiotic Blend. It contains no boric acid.",
         "facts_image_url": "",
         "facts_label": "Supplement facts",
         "facts_col_a": "Ingredient",
         "facts_col_b": "Per serving",
-        "facts_caption": "The full ingredient list and live cultures per suppository are printed on the pack.",
+        "facts_caption": "Per suppository: 5 billion CFU Femina Probiotic Blend. 10 suppositories + 2 applicators per 10s pack.",
         "facts_foot": "Lab-tested · Doctor-formulated · Full transparency"
       }
     },
@@ -479,7 +479,7 @@
           "settings": {
             "icon_url": "https://www.velobiotics.com/cdn/shop/files/verified_24dp_4D8C44.svg?v=1763281966",
             "icon_fallback": "✓",
-            "name": "Probiotic-only formula",
+            "name": "Science-led formula",
             "desc": "Good bacteria, with no boric acid."
           }
         },
@@ -518,7 +518,7 @@
         "d4"
       ],
       "settings": {
-        "eyebrow": "Trusted by Doctors. Proven by Science.",
+        "eyebrow": "Made with care. Backed by science.",
         "title_pre": "Quality you can",
         "title_highlight": "trust.",
         "sub": "A probiotic-only vaginal suppository from the makers of Femina."
@@ -635,28 +635,28 @@
           "type": "q",
           "settings": {
             "question": "Can I use it with Femina Capsules?",
-            "answer": "<p>Yes. The capsule works from the inside every day; Femina Fresh works locally. Many women use both.</p>"
+            "answer": "<p>Yes, and we recommend it. <a href=\"/products/femina-probiotic-capsules-with-cranberry-for-women\">Femina Probiotic Capsules with Cranberry</a> are swallowed once a day and are our recommendation for long-term balance. Femina Fresh works locally, in 7-night courses.</p>"
           }
         },
         "q5": {
           "type": "q",
           "settings": {
-            "question": "Can I use Femina Fresh when pregnant?",
-            "answer": "<p>Femina Fresh contains no boric acid, but please speak to your doctor or midwife before using any vaginal product during pregnancy.</p>"
+            "question": "Can I use Femina Fresh when pregnant or breastfeeding?",
+            "answer": "<p>No. Femina Fresh is not recommended during pregnancy or while breastfeeding.</p>"
           }
         },
         "q6": {
           "type": "q",
           "settings": {
-            "question": "Can I use it during my period?",
-            "answer": "<p>It is best to pause during your period and use Femina Fresh in the days after, when pH tends to be higher.</p>"
+            "question": "Can I have sex while using it?",
+            "answer": "<p>Avoid intercourse during your 7-night course to prevent further irritation.</p>"
           }
         },
         "q7": {
           "type": "q",
           "settings": {
-            "question": "When should I see a doctor?",
-            "answer": "<p>See a healthcare practitioner if you have a fever, pelvic pain, unusual bleeding, sores, or symptoms that are severe or keep coming back. Femina Fresh supports balance; it is not a treatment for infections.</p>"
+            "question": "When should I speak to a doctor first?",
+            "answer": "<p>Ask your doctor before use if you have vaginal bleeding, sores, ulcers, nausea, chills, a sexually transmitted infection (STI) or pelvic inflammatory disease (PID). Femina Fresh is not intended to diagnose, treat, cure or prevent any disease.</p>"
           }
         },
         "q8": {
@@ -665,11 +665,19 @@
             "question": "What if it doesn't work for me?",
             "answer": "<p>If you are not happy within 30 days, we will refund you in full.</p>"
           }
+        },
+        "q9": {
+          "type": "q",
+          "settings": {
+            "question": "How many probiotics are in each suppository?",
+            "answer": "<p>5 billion CFU (live bacteria) of the Femina Probiotic Blend: <em>Lactobacillus acidophilus, L. plantarum, L. rhamnosus, L. reuteri, L. casei, L. fermentum, L. gasseri, Bifidobacterium lactis, B. bifidum</em> and <em>B. longum</em>.</p>"
+          }
         }
       },
       "block_order": [
         "q1",
         "q2",
+        "q9",
         "q3",
         "q4",
         "q5",

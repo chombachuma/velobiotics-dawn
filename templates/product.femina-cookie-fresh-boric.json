@@ -166,7 +166,7 @@
           "type": "point",
           "settings": {
             "icon": "✕",
-            "text": "<strong>Recurrent BV</strong> that antibiotics only briefly clear."
+            "text": "<strong>Odour and discharge</strong> that keep coming back."
           }
         },
         "p2": {
@@ -207,7 +207,7 @@
         "eyebrow": "The Problem",
         "title_pre": "Recurring BV",
         "title_highlight": "and yeast?",
-        "desc": "Stubborn intimate imbalance needs targeted treatment. Oral probiotics help — but direct vaginal action via suppository works faster and breaks the recurrence cycle. Cookie Fresh combines both pathways."
+        "desc": "Odour, discharge and itching often come back when vaginal pH stays raised and good bacteria stay low. Oral probiotics help from the inside; a vaginal suppository works locally, where the imbalance is."
       }
     },
     "solution": {
@@ -224,7 +224,7 @@
           "type": "point",
           "settings": {
             "icon": "✓",
-            "text": "<strong>Boric acid</strong> — clinically proven antiseptic for BV and yeast."
+            "text": "<strong>Boric acid 600 mg</strong>, a long-used ingredient that helps bring vaginal pH back into the acidic range."
           }
         },
         "s3": {
@@ -258,7 +258,7 @@
         "eyebrow": "The Solution",
         "title_pre": "Meet",
         "title_highlight": "Cookie Fresh™ Suppositories.",
-        "desc": "Probiotic strains + boric acid in a vaginal suppository. Direct, targeted action where it matters — restoring pH, eliminating BV and yeast, and breaking the recurrence cycle."
+        "desc": "Boric acid 600 mg plus probiotics in one vaginal suppository. Boric acid helps bring a raised pH back down while the probiotics add good bacteria, to help reduce odour and support your natural balance."
       }
     },
     "related": {
@@ -350,7 +350,7 @@
           "settings": {
             "icon": "🛡️",
             "name": "Targeted BV Defence",
-            "desc": "Direct vaginal action — faster than oral alone."
+            "desc": "Works locally, where it is placed."
           }
         },
         "b2": {
@@ -358,7 +358,7 @@
           "settings": {
             "icon": "🌸",
             "name": "Yeast Infection Relief",
-            "desc": "Boric acid clinically validated against yeast."
+            "desc": "Helps bring a raised vaginal pH back down."
           }
         },
         "b3": {
@@ -373,7 +373,7 @@
           "type": "feat",
           "settings": {
             "icon": "💧",
-            "name": "Odour Elimination",
+            "name": "Helps reduce odour",
             "desc": "Addresses root cause, not just the smell."
           }
         },
@@ -446,7 +446,7 @@
             "icon": "🌸",
             "name": "Boric Acid",
             "amount": "600mg",
-            "desc": "Clinically validated antiseptic for BV and yeast. Restores vaginal pH."
+            "desc": "600 mg per suppository. Helps bring vaginal pH back into the acidic range."
           }
         },
         "i2": {
@@ -525,28 +525,28 @@
         "c1": {
           "type": "stat",
           "settings": {
-            "label": "BV cleared within 14 days",
+            "label": "Said their BV symptoms eased within 14 days",
             "percent": 89
           }
         },
         "c2": {
           "type": "stat",
           "settings": {
-            "label": "Yeast relief within 7 days",
+            "label": "Said itching eased within 7 days",
             "percent": 91
           }
         },
         "c3": {
           "type": "stat",
           "settings": {
-            "label": "pH restored",
+            "label": "Said their pH felt back to normal",
             "percent": 94
           }
         },
         "c4": {
           "type": "stat",
           "settings": {
-            "label": "Recurrence prevention",
+            "label": "Said symptoms had not come back",
             "percent": 83
           }
         },
@@ -569,10 +569,10 @@
         "brand_primary": "#8d2a89",
         "brand_dark": "#6b1f68",
         "brand_tint": "#fdf5fc",
-        "eyebrow": "Real results",
-        "title_pre": "Trusted for",
-        "title_highlight": "Targeted Relief",
-        "sub": "What women report after 14 days of nightly Cookie Fresh use.",
+        "eyebrow": "In their words",
+        "title_pre": "What customers",
+        "title_highlight": "told us",
+        "sub": "Answers from a survey of verified Cookie Fresh customers after 14 nights of use. These are customer experiences, not product claims.",
         "caveat": "Based on a survey of 320+ verified customers. Individual results may vary."
       }
     },
@@ -652,7 +652,7 @@
           "settings": {
             "icon_url": "https://www.velobiotics.com/cdn/shop/files/verified_24dp_4D8C44.svg?v=1763281966",
             "icon_fallback": "✓",
-            "name": "Clinically Validated",
+            "name": "Science-led formula",
             "desc": "Boric acid + probiotics — peer-reviewed for BV and yeast."
           }
         },
@@ -691,7 +691,7 @@
         "d4"
       ],
       "settings": {
-        "eyebrow": "Trusted by Doctors. Proven by Science.",
+        "eyebrow": "Made with care. Backed by science.",
         "title_pre": "Quality you can",
         "title_highlight": "trust.",
         "sub": "Built on peer-reviewed actives, gynaecology guidance, and SAHPRA-aware manufacturing."
@@ -721,7 +721,7 @@
         "o3": {
           "type": "row",
           "settings": {
-            "feature": "Clinical BV/Yeast Action",
+            "feature": "Boric acid for pH reset",
             "brand_state": "yes",
             "b_state": "no",
             "c_state": "no"
@@ -759,7 +759,7 @@
         "brand_tint": "#fdf5fc",
         "eyebrow": "",
         "title": "Why Cookie Fresh Outperforms",
-        "sub": "Probiotic strains plus boric acid in a direct vaginal suppository — clinical results that oral probiotics or antibiotics alone can't match.",
+        "sub": "Boric acid plus probiotics in one vaginal suppository, compared with oral probiotics and antibiotics.",
         "col_features": "Features",
         "col_brand": "Cookie Fresh",
         "brand_logo_url": "",
@@ -808,7 +808,7 @@
           "type": "q",
           "settings": {
             "question": "Can I use this with Femina capsules?",
-            "answer": "<p>Yes — they're complementary. Capsules work systemically, Cookie Fresh works locally. Together they break the recurrence cycle.</p>"
+            "answer": "<p>Yes, and we recommend it. Femina Capsules work from the inside every day and are our long-term choice; Cookie Fresh works locally when you need it.</p>"
           }
         },
         "q5": {
@@ -899,7 +899,7 @@
         "brand_dark": "#6b1f68",
         "brand_light": "#b94db4",
         "badge": "30-day money-back guarantee",
-        "title_pre": "Break the Cycle",
+        "title_pre": "Feel fresh",
         "title_highlight": "Risk-Free for 30 Days",
         "sub": "Join thousands of women who broke the BV and yeast cycle with Cookie Fresh. If it doesn't work, we'll refund every cent.",
         "cta_text": "Add to Cart",

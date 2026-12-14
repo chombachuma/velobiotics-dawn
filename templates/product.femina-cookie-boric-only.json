@@ -164,7 +164,7 @@
         "brand_dark": "#6b1f68",
         "brand_tint": "#fdf5fc",
         "eyebrow": "★ Real Reviews",
-        "title": "Clinical boric acid, real reviews"
+        "title": "Real reviews from real customers"
       }
     },
     "problem": {
@@ -174,7 +174,7 @@
           "type": "point",
           "settings": {
             "icon": "✕",
-            "text": "<strong>Recurrent BV</strong> that antibiotics only briefly clear."
+            "text": "<strong>Odour and discharge</strong> that keep coming back."
           }
         },
         "p2": {
@@ -188,7 +188,7 @@
           "type": "point",
           "settings": {
             "icon": "✕",
-            "text": "<strong>Constant antibiotic cycles</strong> that further disrupt your microbiome."
+            "text": "<strong>Repeated antibiotic courses</strong> that also knock out good bacteria."
           }
         },
         "p4": {
@@ -213,9 +213,9 @@
         "tag_value": "75%",
         "tag_label": "Of BV Cases Recur Within 12 Months",
         "eyebrow": "The Problem",
-        "title_pre": "Antibiotics aren't",
+        "title_pre": "Balance first,",
         "title_highlight": "the only answer.",
-        "desc": "Boric acid has been clinically used for BV and yeast for over 100 years. It's gentle, non-disrupting, and breaks the recurrence cycle that antibiotics often fuel. The simple, clean choice."
+        "desc": "Boric acid has a long history of vaginal use. It helps bring a raised pH back into the acidic range, without adding anything else."
       }
     },
     "solution": {
@@ -239,7 +239,7 @@
           "type": "point",
           "settings": {
             "icon": "✓",
-            "text": "<strong>No antibiotics, no harsh chemicals</strong>. Preserves your microbiome."
+            "text": "<strong>Boric acid only</strong>. No probiotics, no fragrance."
           }
         },
         "s4": {
@@ -267,7 +267,7 @@
         "eyebrow": "The Solution",
         "title_pre": "Meet",
         "title_highlight": "Cookie Fresh™ Boric Acid Only.",
-        "desc": "Pure 600mg pharmaceutical-grade boric acid suppositories. Simple, clinical, effective. The clean choice for stubborn BV and yeast — without antibiotics."
+        "desc": "600 mg pharmaceutical-grade boric acid in a simple vaginal suppository, with no probiotics. It helps bring a raised vaginal pH back down. Follow with Femina Fresh to add good bacteria back."
       }
     },
     "related": {
@@ -359,7 +359,7 @@
           "settings": {
             "icon": "🌸",
             "name": "Pharmaceutical-Grade Boric",
-            "desc": "600mg per suppository. Clinically-validated dose."
+            "desc": "600 mg boric acid per suppository."
           }
         },
         "b2": {
@@ -367,7 +367,7 @@
           "settings": {
             "icon": "🛡️",
             "name": "BV & Yeast Defence",
-            "desc": "Direct action where antibiotics often fail."
+            "desc": "Works locally, where it is placed."
           }
         },
         "b3": {
@@ -383,7 +383,7 @@
           "settings": {
             "icon": "💧",
             "name": "Microbiome-Friendly",
-            "desc": "Unlike antibiotics, doesn't kill good bacteria."
+            "desc": "Boric acid only, nothing else added."
           }
         },
         "b5": {
@@ -455,7 +455,7 @@
             "icon": "🌸",
             "name": "Boric Acid",
             "amount": "600mg",
-            "desc": "Pharmaceutical-grade. Clinically-validated dose for BV and yeast."
+            "desc": "Pharmaceutical-grade, 600 mg per suppository. Helps bring vaginal pH back into the acidic range."
           }
         },
         "i2": {
@@ -489,9 +489,9 @@
           "type": "ingredient",
           "settings": {
             "icon": "🚫",
-            "name": "No Antibiotics",
+            "name": "Boric acid only",
             "amount": "By design",
-            "desc": "Won't kill good bacteria or fuel resistance."
+            "desc": "No probiotics. Pair with Femina Fresh and Femina Capsules for good bacteria."
           }
         },
         "i6": {
@@ -534,28 +534,28 @@
         "c1": {
           "type": "stat",
           "settings": {
-            "label": "BV cleared within 14 days",
+            "label": "Said their BV symptoms eased within 14 days",
             "percent": 87
           }
         },
         "c2": {
           "type": "stat",
           "settings": {
-            "label": "Yeast relief within 7 days",
+            "label": "Said itching eased within 7 days",
             "percent": 92
           }
         },
         "c3": {
           "type": "stat",
           "settings": {
-            "label": "pH restored",
+            "label": "Said their pH felt back to normal",
             "percent": 94
           }
         },
         "c4": {
           "type": "stat",
           "settings": {
-            "label": "Less odour",
+            "label": "Said they noticed less odour",
             "percent": 91
           }
         },
@@ -578,10 +578,10 @@
         "brand_primary": "#8d2a89",
         "brand_dark": "#6b1f68",
         "brand_tint": "#fdf5fc",
-        "eyebrow": "Real results",
-        "title_pre": "Trusted for",
-        "title_highlight": "Clinical Relief",
-        "sub": "What women report after 14 days of nightly Cookie Fresh Boric use.",
+        "eyebrow": "In their words",
+        "title_pre": "What customers",
+        "title_highlight": "told us",
+        "sub": "Answers from a survey of verified customers. These are customer experiences, not product claims.",
         "caveat": "Based on a survey of 210+ verified customers. Individual results may vary."
       }
     },
@@ -661,7 +661,7 @@
           "settings": {
             "icon_url": "https://www.velobiotics.com/cdn/shop/files/verified_24dp_4D8C44.svg?v=1763281966",
             "icon_fallback": "✓",
-            "name": "Clinically Validated",
+            "name": "Science-led formula",
             "desc": "100+ years of evidence-based use."
           }
         },
@@ -700,7 +700,7 @@
         "d4"
       ],
       "settings": {
-        "eyebrow": "Trusted by Doctors. Proven by Science.",
+        "eyebrow": "Made with care. Backed by science.",
         "title_pre": "Quality you can",
         "title_highlight": "trust.",
         "sub": "Built on peer-reviewed actives, gynaecology guidance, and SAHPRA-aware manufacturing."
@@ -730,7 +730,7 @@
         "o3": {
           "type": "row",
           "settings": {
-            "feature": "No Antibiotic Side Effects",
+            "feature": "No probiotics added",
             "brand_state": "yes",
             "b_state": "no",
             "c_state": "no"
@@ -768,7 +768,7 @@
         "brand_tint": "#fdf5fc",
         "eyebrow": "",
         "title": "Why Cookie Fresh Boric Outperforms",
-        "sub": "Pharmaceutical-grade boric acid in a clean vaginal suppository — clinical-grade BV and yeast relief without antibiotics or harsh chemicals.",
+        "sub": "Pharmaceutical-grade boric acid in a simple vaginal suppository, compared with the other options.",
         "col_features": "Features",
         "col_brand": "Cookie Fresh Boric",
         "brand_logo_url": "",
@@ -803,7 +803,7 @@
           "type": "q",
           "settings": {
             "question": "Is boric acid safe?",
-            "answer": "<p>Yes — vaginal boric acid suppositories have been clinically used for over 100 years. They are not for oral use.</p>"
+            "answer": "<p>Vaginal boric acid suppositories have a long history of use. They are for vaginal use only: never swallow them, and do not use if pregnant, trying to conceive or breastfeeding.</p>"
           }
         },
         "q3": {
@@ -817,7 +817,7 @@
           "type": "q",
           "settings": {
             "question": "Can I use this with antibiotics?",
-            "answer": "<p>Yes — boric acid can complement antibiotic treatment and helps prevent recurrence after antibiotics finish.</p>"
+            "answer": "<p>Ask your doctor before combining it with any prescribed treatment. After antibiotics, Femina Fresh is the suppository designed to put good bacteria back.</p>"
           }
         },
         "q5": {
@@ -892,9 +892,9 @@
         "brand_dark": "#6b1f68",
         "brand_light": "#b94db4",
         "badge": "30-day money-back guarantee",
-        "title_pre": "Clinical Relief",
+        "title_pre": "Simple pH reset",
         "title_highlight": "Risk-Free for 30 Days",
-        "sub": "Join thousands of women using clinical-grade boric acid for BV and yeast. If it doesn't work, we'll refund every cent.",
+        "sub": "600 mg boric acid, nothing else. If you are not happy within 30 days, we will refund you in full.",
         "cta_text": "Add to Cart",
         "cta_link": "#vbpForm"
       }

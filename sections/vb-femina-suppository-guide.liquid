@@ -31,8 +31,8 @@
         <span class="vb-fsg__role vb-fsg__role--fresh">Restore &amp; maintain</span>
         {%- if p_fresh.featured_image -%}<img class="vb-fsg__img" src="{{ p_fresh.featured_image | image_url: width: 360 }}" alt="Femina Fresh Probiotics Suppositories" loading="lazy" width="180" height="180">{%- endif -%}
         <h3 class="vb-fsg__name">Femina Fresh</h3>
-        <p class="vb-fsg__formula"><b>Probiotics ONLY</b> · no boric acid</p>
-        <p class="vb-fsg__does">Puts good bacteria back where they live, to help keep your vaginal pH in its healthy acidic range and support everyday freshness.</p>
+        <p class="vb-fsg__formula"><b>Probiotics ONLY</b> · 5 billion CFU · no boric acid</p>
+        <p class="vb-fsg__does">10 strains of the Femina Probiotic Blend placed where they live, to improve vaginal pH balance and help reduce odour, yeast and BV.</p>
         <p class="vb-fsg__h">Choose it when</p>
         <ul class="vb-fsg__list">
           <li>you have finished antibiotics</li>
@@ -40,8 +40,8 @@
           <li>you want freshness after your period or intimacy</li>
           <li>you prefer a gentle option with <b>no boric acid</b></li>
         </ul>
-        <p class="vb-fsg__note">Boric-acid free. If you are pregnant, ask your doctor or midwife before using any vaginal product.</p>
-        <p class="vb-fsg__packs">10s and 20s · 1 at bedtime</p>
+        <p class="vb-fsg__note vb-fsg__note--warn">Boric-acid free, but not recommended if pregnant or breastfeeding.</p>
+        <p class="vb-fsg__packs">10s and 20s · 1 at bedtime for 7 nights</p>
         {%- if p_fresh -%}<p class="vb-fsg__price">From {{ p_fresh.price_min | money }}</p>{%- endif -%}
         {%- unless cur == h_fresh -%}<a class="vb-fsg__cta" href="/products/{{ h_fresh }}">See Femina Fresh</a>{%- endunless -%}
       </article>
@@ -91,24 +91,25 @@
       <table class="vb-fsg__table">
         <thead><tr><th></th><th>Femina Fresh</th><th>Cookie Fresh with Probiotics</th><th>Cookie Fresh Boric Acid ONLY</th></tr></thead>
         <tbody>
-          <tr><td>Probiotics (good bacteria)</td><td class="y">Yes</td><td class="y">Yes</td><td class="n">No</td></tr>
+          <tr><td>Probiotics (good bacteria)</td><td class="y">Yes, 5 billion CFU</td><td class="y">Yes</td><td class="n">No</td></tr>
           <tr><td>Boric acid 600 mg</td><td class="n">No</td><td class="y">Yes</td><td class="y">Yes</td></tr>
           <tr><td>Brings a raised pH down during a flare</td><td class="n">No</td><td class="y">Yes</td><td class="y">Yes</td></tr>
           <tr><td>Restores and maintains good bacteria</td><td class="y">Yes</td><td class="y">Yes</td><td class="n">No</td></tr>
           <tr><td>Boric-acid free</td><td class="y">Yes</td><td class="n">No</td><td class="n">No</td></tr>
+          <tr><td>Use in pregnancy or breastfeeding</td><td class="n">No</td><td class="n">No</td><td class="n">No</td></tr>
           <tr><td>Pack sizes</td><td>10s, 20s</td><td>10s, 20s</td><td>10s, 20s</td></tr>
         </tbody>
       </table>
     </div>
 
     <div class="vb-fsg__routine">
-      <p><b>A simple way to use them together:</b> calm a flare with <a href="/products/{{ h_combo }}">Cookie Fresh with Probiotics</a> (or <a href="/products/{{ h_boric }}">Boric Acid ONLY</a>), then follow with <a href="/products/{{ h_fresh }}">Femina Fresh</a> to put good bacteria back and keep them there.</p>
+      <p><b>A simple way to use them together:</b> calm a flare with <a href="/products/{{ h_combo }}">Cookie Fresh with Probiotics</a> (or <a href="/products/{{ h_boric }}">Boric Acid ONLY</a>), then follow with <a href="/products/{{ h_fresh }}">Femina Fresh</a> to put good bacteria back. <b>For long-term balance, take <a href="/products/{{ h_caps }}">Femina Probiotic Capsules with Cranberry</a> once a day.</b> Suppositories are for short courses; the capsule is for every day.</p>
     </div>
 
     <div class="vb-fsg__caps{% if cur == h_caps %} is-current{% endif %}">
       <div>
         <p class="vb-fsg__caps-t">Not the same as Femina Probiotic Capsules</p>
-        <p class="vb-fsg__caps-d">The three products above are <b>vaginal suppositories</b> that work locally. <a href="/products/{{ h_caps }}">Femina Probiotic Capsules with Cranberry</a> are swallowed once a day and work from the inside, with 10 probiotic strains plus cranberry for urinary support. Many women use a capsule daily and a suppository when they need it.</p>
+        <p class="vb-fsg__caps-d">The three products above are <b>vaginal suppositories</b> that work locally. <a href="/products/{{ h_caps }}">Femina Probiotic Capsules with Cranberry</a> are swallowed once a day and work from the inside, with 10 probiotic strains plus cranberry for urinary support. The capsule is our recommendation for long-term use, with a suppository course when you need extra local support.</p>
       </div>
       <a class="vb-fsg__quiz" href="/pages/quiz?utm_source=pdp&utm_medium=femina_guide&utm_campaign=biomatch">Not sure? Take the 60-second BioMatch quiz</a>
     </div>

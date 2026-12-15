@@ -1,0 +1,57 @@
+{%- comment -%} Festive closure 15 Dec 2026 - 5 Jan 2027 (Chomba). Store reopens 6 Jan 2027. Auto-expires; remove on reopening. {%- endcomment -%}
+{%- assign vbfc_today = 'now' | date: '%Y%m%d' | plus: 0 -%}
+{%- if vbfc_today < 20270106 -%}
+{%- assign vbfc_cc = localization.country.iso_code -%}
+{%- assign vbfc_tk = 'https://www.takealot.com/all?filter=Brand:Velobiotics' -%}
+{%- assign vbfc_az = 'https://www.amazon.co.za/s?k=velobiotics' -%}
+{%- assign vbfc_q = '' -%}
+{%- if template.name == 'product' -%}{%- assign vbfc_q = product.title | split: '(' | first | split: '–' | first | strip | url_encode -%}{%- endif -%}
+<style>
+  .vbfc-bar{background:#1E4D3A;color:#fff;text-align:center;padding:12px 16px;font-size:15px;line-height:1.45;position:relative;z-index:1}
+  .vbfc-bar a{color:#fff;font-weight:700;text-decoration:underline;white-space:nowrap}
+  .vbfc-box{border:2px solid #1E4D3A;border-radius:12px;padding:16px;margin:16px 0;background:#F3F8F5}
+  .vbfc-box p{margin:0 0 10px;font-size:15px}
+  .vbfc-btns{display:flex;gap:10px;flex-wrap:wrap}
+  .vbfc-btn{display:inline-block;padding:12px 18px;border-radius:999px;font-weight:700;text-decoration:none!important;color:#fff!important}
+  .vbfc-tk{background:#0B79BF}.vbfc-az{background:#232F3E}
+  product-form form button[name="add"], .product-form__buttons, .shopify-payment-button, shopify-buy-it-now-button, .quick-add, .quick-add__submit, button[name="add"], [name="checkout"], .cart__checkout-button, #checkout, cart-drawer .cart__ctas, cart-notification, .cart-notification, .vb-wheel, #vb-wheel { display:none!important }
+</style>
+<div class="vbfc-bar" role="region" aria-label="Festive closure notice">
+  {%- if vbfc_cc == 'ZA' -%}
+    We're closed for the festive season and reopen on <strong>6 January 2027</strong>. Need your probiotics sooner? Shop Velobiotics on <a href="{{ vbfc_tk }}" target="_blank" rel="noopener">Takealot</a> or <a href="{{ vbfc_az }}" target="_blank" rel="noopener">Amazon.co.za</a>.
+  {%- else -%}
+    Our store is taking a festive break. Orders reopen on <strong>6 January 2027</strong>. Thank you for your patience.
+  {%- endif -%}
+</div>
+<script>
+(function(){
+  var ZA = {{ vbfc_cc | json }} === 'ZA';
+  var tk = {{ vbfc_tk | json }}, az = {{ vbfc_az | json }}, q = {{ vbfc_q | json }};
+  if (q) { tk = tk + '&qsearch=' + q; az = az + '+' + q; }
+  function box(){
+    var b = document.createElement('div'); b.className = 'vbfc-box';
+    b.innerHTML = ZA
+      ? '<p><strong>Our store is closed until 6 January 2027.</strong> You can still buy Velobiotics on Takealot or Amazon.co.za.</p><div class="vbfc-btns"><a class="vbfc-btn vbfc-tk" target="_blank" rel="noopener" href="'+tk+'">Buy on Takealot</a><a class="vbfc-btn vbfc-az" target="_blank" rel="noopener" href="'+az+'">Buy on Amazon.co.za</a></div>'
+      : '<p><strong>Our store is closed until 6 January 2027.</strong> Orders reopen then.</p>';
+    return b;
+  }
+  // Block any add-to-cart / checkout submission
+  document.addEventListener('submit', function(e){
+    var a = (e.target && e.target.getAttribute('action')) || '';
+    if (/\/cart(\/add)?|\/checkout/.test(a)) { e.preventDefault(); e.stopPropagation(); }
+  }, true);
+  document.addEventListener('click', function(e){
+    var el = e.target.closest && e.target.closest('a[href*="/checkout"],button[name="checkout"],button[name="add"]');
+    if (el) { e.preventDefault(); e.stopPropagation(); }
+  }, true);
+  document.addEventListener('DOMContentLoaded', function(){
+    document.querySelectorAll('product-form, .product-form').forEach(function(f){
+      if (!f.parentNode.querySelector('.vbfc-box')) f.parentNode.insertBefore(box(), f);
+    });
+    if (/^\/(cart)(\/|$)/.test(location.pathname)) {
+      var m = document.querySelector('main') || document.body; m.insertBefore(box(), m.firstChild);
+    }
+  });
+})();
+</script>
+{%- endif -%}

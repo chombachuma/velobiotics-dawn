@@ -14,7 +14,7 @@
   .vbfc-btns{display:flex;gap:10px;flex-wrap:wrap}
   .vbfc-btn{display:inline-block;padding:12px 18px;border-radius:999px;font-weight:700;text-decoration:none!important;color:#fff!important}
   .vbfc-tk{background:#0B79BF}.vbfc-az{background:#232F3E}
-  product-form form button[name="add"], .product-form__buttons, .shopify-payment-button, shopify-buy-it-now-button, .quick-add, .quick-add__submit, button[name="add"], [name="checkout"], .cart__checkout-button, #checkout, cart-drawer .cart__ctas, cart-notification, .cart-notification, .vb-wheel, #vb-wheel { display:none!important }
+  product-form form button[name="add"], .product-form__buttons, .shopify-payment-button, shopify-buy-it-now-button, .quick-add, .quick-add__submit, button[name="add"], [name="checkout"], .cart__checkout-button, #checkout, cart-drawer .cart__ctas, cart-notification, .cart-notification, .vb-wheel, #vb-wheel, button[class*="atc"], [data-vbp-atc], [data-vbpr-atc], [data-vbpof-atc], .vb-pfc__cta, .vb-pof__cta, .announcement-bar-section { display:none!important }
 </style>
 <div class="vbfc-bar" role="region" aria-label="Festive closure notice">
   {%- if vbfc_cc == 'ZA' -%}
@@ -35,17 +35,22 @@
       : '<p><strong>Our store is closed until 6 January 2027.</strong> Orders reopen then.</p>';
     return b;
   }
+  // Block cart adds made by script (fetch / XHR)
+  var rx = /\/cart\/(add|update|change)(\.js)?/;
+  var of = window.fetch; if (of) window.fetch = function(u, o){ var url = (typeof u === 'string') ? u : (u && u.url) || ''; if (rx.test(url)) { return Promise.reject(new Error('Store closed until 6 January 2027')); } return of.apply(this, arguments); };
+  var oo = XMLHttpRequest.prototype.open; XMLHttpRequest.prototype.open = function(m, u){ if (rx.test(u||'')) { this._vbfcBlock = true; } return oo.apply(this, arguments); };
+  var os = XMLHttpRequest.prototype.send; XMLHttpRequest.prototype.send = function(){ if (this._vbfcBlock) { return; } return os.apply(this, arguments); };
   // Block any add-to-cart / checkout submission
   document.addEventListener('submit', function(e){
     var a = (e.target && e.target.getAttribute('action')) || '';
     if (/\/cart(\/add)?|\/checkout/.test(a)) { e.preventDefault(); e.stopPropagation(); }
   }, true);
   document.addEventListener('click', function(e){
-    var el = e.target.closest && e.target.closest('a[href*="/checkout"],button[name="checkout"],button[name="add"]');
+    var el = e.target.closest && e.target.closest('a[href*="/checkout"],button[name="checkout"],button[name="add"],button[class*="atc"],[data-vbpr-atc],[data-vbpof-atc]');
     if (el) { e.preventDefault(); e.stopPropagation(); }
   }, true);
   document.addEventListener('DOMContentLoaded', function(){
-    document.querySelectorAll('product-form, .product-form').forEach(function(f){
+    document.querySelectorAll('#vbpForm, product-form, .product-form').forEach(function(f){
       if (!f.parentNode.querySelector('.vbfc-box')) f.parentNode.insertBefore(box(), f);
     });
     if (/^\/(cart)(\/|$)/.test(location.pathname)) {

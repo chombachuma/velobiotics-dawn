@@ -1,6 +1,7 @@
-{%- comment -%} Festive closure 15 Dec 2026 - 5 Jan 2027 (Chomba). Store reopens 6 Jan 2027. Auto-expires; remove on reopening. {%- endcomment -%}
+{%- comment -%} SA ONLY (velobiotics.co.za). US store stays open. Festive closure 15 Dec 2026 - 5 Jan 2027 (Chomba). Store reopens 6 Jan 2027. Auto-expires; remove on reopening. {%- endcomment -%}
 {%- assign vbfc_today = 'now' | date: '%Y%m%d' | plus: 0 -%}
-{%- if vbfc_today < 20270106 -%}
+{%- assign vbfc_za = false -%}{%- if request.host contains 'velobiotics.co.za' or localization.country.iso_code == 'ZA' -%}{%- assign vbfc_za = true -%}{%- endif -%}
+{%- if vbfc_today < 20270106 and vbfc_za -%}
 {%- assign vbfc_cc = localization.country.iso_code -%}
 {%- assign vbfc_tk = 'https://www.takealot.com/all?filter=Brand:Velobiotics' -%}
 {%- assign vbfc_az = 'https://www.amazon.co.za/s?k=velobiotics' -%}

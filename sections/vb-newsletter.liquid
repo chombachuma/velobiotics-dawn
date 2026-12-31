@@ -19,22 +19,7 @@
       <h2 class="vb-h2">Join the Gut Wellness Community</h2>
       <p class="vb-lead">Get <strong>10% off your first order</strong> plus exclusive health tips from doctors and nutrition experts — straight to your inbox.</p>
 
-      {% form 'customer', class: 'vb-nl__form' %}
-        <input type="hidden" name="contact[tags]" value="newsletter">
-        <div class="vb-nl__form-row">
-          <input
-            type="email"
-            name="contact[email]"
-            placeholder="Enter your email address"
-            required
-            autocomplete="email"
-            class="vb-nl__input"
-            aria-label="Email address"
-          >
-          <button type="submit" class="vb-btn vb-btn--primary vb-btn--lg">Subscribe Now</button>
-        </div>
-        <p class="vb-nl__disclaimer">No spam, ever. Unsubscribe anytime. We respect your privacy.</p>
-      {% endform %}
+      <div class="vb-nl__form">{%- render 'vb-signup-form', fid: 'VBNewsletterSection', row_class: 'vb-nl__form-row', input_class: 'vb-nl__input', btn_class: 'vb-btn vb-btn--primary vb-btn--lg', btn_label: 'Subscribe Now', note_class: 'vb-nl__disclaimer', placeholder: 'Enter your email address' -%}</div>
 
       <div class="vb-nl__perks">
         <div class="vb-nl__perk">✅ <span>10% off first order</span></div>

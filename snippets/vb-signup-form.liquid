@@ -1,0 +1,40 @@
+{%- comment -%}
+  Newsletter sign-up with a consent tick and a bot check (31 Dec 2026). Posts to Mautic hooks (/hooks/footer), which starts the
+  double opt-in. Params: fid, row_class, input_class, btn_class, btn_label, note_class, placeholder.
+{%- endcomment -%}
+<form id="{{ fid }}" class="vb-signup" novalidate onsubmit="return false">
+  <div class="{{ row_class }}">
+    <label for="{{ fid }}-email" class="visually-hidden">Email</label>
+    <input id="{{ fid }}-email" type="email" name="email" placeholder="{{ placeholder | default: 'Enter your email' }}" required class="{{ input_class }}" autocomplete="email">
+    <button type="submit" class="{{ btn_class }}">{{ btn_label | default: 'Subscribe' }}</button>
+  </div>
+  <div style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+  <label class="vb-signup__consent" style="display:flex;gap:8px;align-items:flex-start;margin:10px 0 0;font-size:13px;line-height:1.45;cursor:pointer">
+    <input type="checkbox" name="consent" required style="margin-top:2px;width:16px;height:16px;flex:0 0 auto">
+    <span>Yes, email me gut-health tips and offers from Velobiotics. I can unsubscribe at any time.</span>
+  </label>
+  <p class="{{ note_class }}" data-vb-nl-note>We will send one email to confirm it's you. Handled under {%- render 'vb-market', key: 'privacy_law' -%}. <a href="/policies/privacy-policy">Privacy Policy</a>.</p>
+</form>
+<script>
+(function(){
+  var f = document.getElementById({{ fid | json }}); if (!f || f.dataset.vb) return; f.dataset.vb = '1';
+  var t0 = Date.now(), note = f.querySelector('[data-vb-nl-note]'), btn = f.querySelector('button[type=submit]'), input = f.querySelector('input[type=email]'), tick = f.querySelector('input[name=consent]'), hp = f.querySelector('input[name=website]');
+  function say(m){ note.textContent = m; }
+  function hex(buf){ return Array.prototype.map.call(new Uint8Array(buf), function(b){ return ('0' + b.toString(16)).slice(-2); }).join(''); }
+  f.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = (input.value || '').trim().toLowerCase();
+    if (!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/.test(email)) { say('Please enter a valid email address.'); input.focus(); return; }
+    if (!tick.checked) { say('Please tick the box so we know you want our emails.'); tick.focus(); return; }
+    btn.disabled = true; var label = btn.textContent; btn.textContent = 'Adding you…';
+    var ts = Date.now();
+    crypto.subtle.digest('SHA-256', new TextEncoder().encode(email + '|' + ts + '|vb-footer')).then(function(d){
+      return fetch('https://mautic.velobiotics.com/hooks/footer', { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Pixel-Key': '82d96dc487a9210eca5f6edf3bf93f3d' },
+        body: JSON.stringify({ email: email, consent: true, hp: hp.value || '', t: ts - t0, ts: ts, k: hex(d).slice(0, 16), market: {{ localization.country.iso_code | json }}, url: location.href.split('?')[0] }) });
+    }).then(function(r){ return r.json(); }).then(function(d){
+      if (d && d.ok) { say(d.confirm === false ? '✓ You are already on the list. Thank you.' : '✓ Almost there. Check your inbox and tap the link to confirm.'); input.value = ''; tick.checked = false; btn.textContent = 'Done'; }
+      else { say((d && d.why) || 'Something went wrong. Please try again.'); btn.disabled = false; btn.textContent = label; }
+    }).catch(function(){ say('Something went wrong. Please try again in a moment.'); btn.disabled = false; btn.textContent = label; });
+  });
+})();
+</script>

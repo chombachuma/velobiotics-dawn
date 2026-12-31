@@ -72,32 +72,7 @@
         <h3 class="vb-footer__email-heading">{{ section.settings.email_heading | default: 'Your Health. Our Knowledge.' }}</h3>
         <p class="vb-footer__email-sub">{{ section.settings.email_sub | default: 'Science-backed tips, exclusive offers, early access to new products.' }}</p>
       </div>
-      {%- form 'customer', id: 'VBFooterNewsletter' -%}
-        <input type="hidden" name="contact[tags]" value="newsletter">
-        <div class="vb-footer__email-row">
-          <label for="vb-footer-email" class="visually-hidden">Email</label>
-          <input id="vb-footer-email" type="email" name="contact[email]" placeholder="Enter your email" required class="vb-footer__email-input" autocomplete="email">
-          <button type="submit">Subscribe</button>
-        </div>
-        <p class="vb-footer__email-note" data-vb-nl-note>By subscribing you consent to Velobiotics (Pty) Ltd emailing you gut-health tips and offers under {%- render 'vb-market', key: 'privacy_law' -%}. No spam, unsubscribe anytime. <a href="/policies/privacy-policy">Privacy Policy</a>.</p>
-      {%- endform -%}
-      <script>
-      (function(){
-        var f = document.getElementById('VBFooterNewsletter'); if (!f) return;
-        var note = f.querySelector('[data-vb-nl-note]'), btn = f.querySelector('button[type=submit]'), input = f.querySelector('input[type=email]');
-        f.addEventListener('submit', function(e){
-          var email = (input.value || '').trim(); if (!email) return;
-          e.preventDefault(); btn.disabled = true; var label = btn.textContent; btn.textContent = 'Adding you…';
-          fetch('https://elara-cef2631f.base44.app/functions/newsletterSubscribe', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: email, source: 'footer' }) })
-            .then(function(r){ return r.json(); })
-            .then(function(d){
-              if (d && d.ok) { note.textContent = '✓ You are in. Welcome to the Velobiotics community — first tips land in your inbox soon.'; note.style.color = '#fff'; input.value = ''; btn.textContent = 'Subscribed'; }
-              else { throw new Error('bad'); }
-            })
-            .catch(function(){ btn.disabled = false; btn.textContent = label; f.removeEventListener('submit', arguments.callee); f.submit(); });
-        });
-      })();
-      </script>
+      {%- render 'vb-signup-form', fid: 'VBFooterNewsletter', row_class: 'vb-footer__email-row', input_class: 'vb-footer__email-input', btn_class: '', btn_label: 'Subscribe', note_class: 'vb-footer__email-note' -%}
     </div>
   </div>
 
